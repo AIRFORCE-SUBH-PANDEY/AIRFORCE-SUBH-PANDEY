@@ -22,7 +22,7 @@
 
 ---
 
-## <a id="about"></a>⚡ About
+<div align="center">\n\n<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/aviation-mark.svg" width="54" alt="Minimal aviation-inspired mark"/>\n\n<sub>DISCIPLINE · PRECISION · CURIOSITY</sub>\n\n</div>\n\n## <a id="about"></a>⚡ About
 
 I'm a Computer Science student focused on **AI & Machine Learning**, interested in building useful, interactive software that brings ideas to life.
 
