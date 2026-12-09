@@ -154,14 +154,22 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="GitHub statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="GitHub statistics" width="100%"/>
 </a>
+</td>
+<td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="Most used languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="Most used languages" width="100%"/>
 </a>
+</td>
+</tr>
+</table>
 
-<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" width="100%"/>
 
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Want%20to%20see%20what%20I'm%20building%3F-View%20repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Browse repositories"/></a>
 
