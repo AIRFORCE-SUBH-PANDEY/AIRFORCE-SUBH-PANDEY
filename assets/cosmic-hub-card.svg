@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">Enter The Hub of Webs — Cosmic Snap Lab</title><desc id="d">A glowing cosmic portal with six infinity stones. Click to explore Subh's interactive project hub.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b39"/><stop offset=".55" stop-color="#25204b"/><stop offset="1" stop-color="#073c4b"/></linearGradient><radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".65"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient><linearGradient id="txt" x2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#b7f4ff"/><stop offset="1" stop-color="#c4a7ff"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="18"/></filter><filter id="shine"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="330" rx="28" fill="url(#bg)"/><circle cx="915" cy="150" r="230" fill="url(#glow)" filter="url(#blur)"/>
+<g opacity=".32" fill="#d8eaff"><circle cx="65" cy="50" r="2"/><circle cx="250" cy="255" r="2"/><circle cx="490" cy="70" r="1.8"/><circle cx="720" cy="275" r="2"/><circle cx="1080" cy="55" r="2"/><circle cx="1135" cy="245" r="1.5"/></g>
+<g transform="translate(850 26)" fill="none" stroke="#9beeff" stroke-opacity=".38"><circle cx="150" cy="138" r="110" stroke-width="2"/><circle cx="150" cy="138" r="91" stroke-width="1" stroke-dasharray="4 10"/></g>
+<g filter="url(#shine)" stroke="#fff" stroke-width="3"><circle cx="997" cy="70" r="16" fill="#3b82f6"/><circle cx="1064" cy="125" r="16" fill="#facc15"/><circle cx="1048" cy="206" r="16" fill="#ef4444"/><circle cx="970" cy="247" r="16" fill="#a855f7"/><circle cx="906" cy="208" r="16" fill="#22c55e"/><circle cx="908" cy="112" r="16" fill="#f97316"/></g>
+<text x="68" y="76" fill="#67e8f9" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">SUBH PANDEY  /  PROJECT PORTAL</text>
+<text x="68" y="151" fill="url(#txt)" font-family="Arial,sans-serif" font-size="57" font-weight="800">THE HUB OF WEBS</text>
+<text x="71" y="194" fill="#c8d5ed" font-family="Arial,sans-serif" font-size="22">Explore projects. Open experiments. Play with ideas.</text>
+<rect x="68" y="235" width="250" height="54" rx="13" fill="#00d5f2"/><text x="193" y="270" text-anchor="middle" fill="#071321" font-family="Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1">ENTER THE HUB  ↗</text>
+<text x="350" y="269" fill="#aebbd4" font-family="Arial,sans-serif" font-size="15">PROJECTS  ·  LIVE PREVIEWS  ·  COSMIC SNAP LAB</text>
+</svg>
