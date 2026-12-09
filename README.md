@@ -1,8 +1,4 @@
-<!--
-  Profile README for AIRFORCE-SUBH-PANDEY
-  GitHub renders Markdown/HTML here; arbitrary JavaScript is not supported.
--->
-
+<!-- Profile README: GitHub supports Markdown, HTML details, links and animated images; not arbitrary JavaScript. -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:050816,45:111C3D,100:00D4FF&text=SUBH%20PANDEY&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20ideas%20into%20working%20software&descAlignY=60&descSize=16" width="100%" alt="Subh Pandey profile banner"/>
@@ -12,15 +8,21 @@
 </a>
 
 <p>
-  <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-00D4FF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="#about"><img src="https://img.shields.io/badge/01-About-111C3D?style=for-the-badge&logo=github&logoColor=00D4FF" alt="About"/></a>
+  <a href="#toolkit"><img src="https://img.shields.io/badge/02-Toolkit-111C3D?style=for-the-badge&logo=visualstudiocode&logoColor=00D4FF" alt="Toolkit"/></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/03-Projects-111C3D?style=for-the-badge&logo=rocket&logoColor=00D4FF" alt="Projects"/></a>
+  <a href="#activity"><img src="https://img.shields.io/badge/04-Activity-111C3D?style=for-the-badge&logo=github&logoColor=00D4FF" alt="Activity"/></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/05-Connect-111C3D?style=for-the-badge&logo=maildotru&logoColor=00D4FF" alt="Connect"/></a>
 </p>
+
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Explore repositories"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
 
 </div>
 
 ---
 
-## ⚡ About
+## <a id="about"></a>⚡ About
 
 I'm a Computer Science student focused on **AI & Machine Learning**, interested in building useful, interactive software that brings ideas to life.
 
@@ -28,8 +30,17 @@ I'm a Computer Science student focused on **AI & Machine Learning**, interested 
 - 🧮 Building browser-based mathematics and productivity applications.
 - 🎮 Experimenting with games, interfaces, and interactive experiences.
 - 🌱 Currently learning, building, testing, and improving one project at a time.
+- ✈️ A small influence: the Air Force values of discipline, precision, and commitment.
 
-## 🛠️ Tech I work with
+<details>
+<summary><strong>🔎 A little more about how I build</strong> — click to expand</summary>
+<br/>
+
+I like projects that combine logic with a usable interface: tools that solve a real problem, explain their output, and feel good to use. I prefer learning by building, testing edge cases, and iterating on feedback.
+
+</details>
+
+## <a id="toolkit"></a>🛠️ Toolkit
 
 <div align="center">
 
@@ -37,7 +48,21 @@ I'm a Computer Science student focused on **AI & Machine Learning**, interested 
 
 </div>
 
-## 🚀 Featured projects
+<details>
+<summary><strong>🧰 Technologies and areas I'm exploring</strong></summary>
+<br/>
+
+| Area | Focus |
+|---|---|
+| Web development | Responsive interfaces, browser applications |
+| Programming | Python, JavaScript |
+| Data & backend | Firebase, browser storage, APIs |
+| Computer science | Problem solving, mathematics, algorithms |
+| Exploring | AI/ML and practical applications |
+
+</details>
+
+## <a id="projects"></a>🚀 Featured projects
 
 <table>
 <tr>
@@ -49,6 +74,8 @@ A browser-based mathematics workbench for symbolic algebra, calculus, matrices, 
 
 **Built with:** HTML · CSS · JavaScript · Pyodide · SymPy
 
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="OmniMath source"/></a>
+
 </td>
 <td width="50%" valign="top">
 
@@ -57,6 +84,8 @@ A browser-based mathematics workbench for symbolic algebra, calculus, matrices, 
 A mobile-friendly retro arcade with Snake, Mine-Tac-Toe, and classic Tic-Tac-Toe.
 
 **Built with:** HTML5 Canvas · CSS · JavaScript
+
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Arcade source"/></a>
 
 </td>
 </tr>
@@ -69,6 +98,8 @@ A synthwave-style 3D perspective arcade game with procedural audio, ghost racing
 
 **Built with:** HTML Canvas · CSS · JavaScript · Web Audio API
 
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/neon_run"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Neon Drift source"/></a>
+
 </td>
 <td width="50%" valign="top">
 
@@ -77,6 +108,8 @@ A synthwave-style 3D perspective arcade game with procedural audio, ghost racing
 A marks, SGPA, and CGPA calculator with target simulation, PDF parsing, and optional cross-device sync.
 
 **Built with:** HTML · CSS · JavaScript · Firebase
+
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="CGPA source"/></a>
 
 </td>
 </tr>
@@ -89,6 +122,8 @@ A personal project hub for organizing and launching web projects, with code view
 
 **Built with:** HTML · CSS · JavaScript
 
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Hub source"/></a>
+
 </td>
 <td width="50%" valign="top">
 
@@ -98,15 +133,24 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 **Built with:** HTML · CSS · JavaScript
 
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/expenses"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Expense tracker source"/></a>
+
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><strong>Explore all repositories →</strong></a>
-</p>
+<details>
+<summary><strong>🗂️ More repositories and experiments</strong> — open to explore</summary>
+<br/>
 
-## 📈 GitHub activity
+- [snake-server](https://github.com/AIRFORCE-SUBH-PANDEY/snake-server) — multiplayer Snake server experiment.
+- [taskflow.py](https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py) — task and priority organizer.
+
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/See%20every%20repository-Explore-7C3AED?style=for-the-badge&logo=github" alt="All repositories"/></a>
+
+</details>
+
+## <a id="activity"></a>📈 GitHub activity
 
 <div align="center">
 
@@ -115,15 +159,25 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 <img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
 
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Want%20to%20see%20what%20I'm%20building%3F-View%20repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Browse repositories"/></a>
+
 </div>
 
-## 🤝 Connect
+<details>
+<summary><strong>📌 What these panels show</strong></summary>
+<br/>
+
+- **GitHub stats:** public contribution and repository activity.
+- **Top languages:** language distribution detected across public repositories; this is not a measure of skill.
+- **Contribution streak:** consecutive days with qualifying GitHub contributions.
+
+</details>
+
+## <a id="connect"></a>🤝 Connect
 
 <div align="center">
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-  <img src="https://img.shields.io/badge/GitHub-AIRFORCE--SUBH--PANDEY-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
-</a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/GitHub-AIRFORCE--SUBH--PANDEY-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
 
 <br/><br/>
 
