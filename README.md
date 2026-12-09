@@ -158,12 +158,12 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="GitHub statistics" width="100%"/>
+<img src="./profile/stats.svg" alt="GitHub statistics" width="100%"/>
 </a>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="Most used languages" width="100%"/>
+<img src="./profile/top-langs.svg" alt="Most used languages" width="100%"/>
 </a>
 </td>
 </tr>
@@ -182,6 +182,8 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 - **GitHub stats:** public repository and contribution summary.
 - **Top languages:** language distribution detected across public repositories; this is not a measure of skill.
 - **Contribution streak:** consecutive days with qualifying GitHub contributions.
+
+The first two cards are generated into this repository by GitHub Actions, rather than relying on a shared third-party image server.
 
 </details>
 
