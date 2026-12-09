@@ -70,15 +70,29 @@ I like projects that combine logic with a usable interface: tools that solve a r
 
 </details>
 
-## <a id="snap-lab"></a>🟣 Cosmic Snap Lab
+## <a id="hub"></a>🌌 Step inside my project universe
 
 <div align="center">
 
-A playful interactive experiment inspired by cosmic stones, balance and one dramatic snap.
+<a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#cosmic-snap-lab">
+  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-hub-card.svg" width="100%" alt="Enter The Hub of Webs — projects, live previews and Cosmic Snap Lab"/>
+</a>
 
-<a href="https://airforce-subh-pandey.github.io/AIRFORCE-SUBH-PANDEY/snap-lab/"><img src="https://img.shields.io/badge/OPEN%20SNAP%20LAB-Explore%20the%20experience-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Snap Lab"/></a>
+**Not just a portfolio — an interactive launchpad.**
 
-<sub>Six stones · Six modes · Custom gauntlet · Particle effects</sub>
+Explore my projects, open live previews, inspect experiments, and discover the **Cosmic Snap Lab**.
+
+<a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#cosmic-snap-lab"><img src="https://img.shields.io/badge/🚀%20ENTER%20THE%20HUB-Open%20interactive%20project%20universe-00D5F2?style=for-the-badge&labelColor=111B39" alt="Enter The Hub of Webs"/></a>
+
+<details>
+<summary><strong>✨ What can I explore inside?</strong> — click to reveal</summary>
+
+- 🎮 Interactive projects and browser experiments.
+- 🧮 Mathematics and productivity tools.
+- 🟣 Cosmic Snap Lab — six stones, multiple modes and snap effects.
+- 🔍 Project source, previews and build experiments.
+
+</details>
 
 </div>
 
