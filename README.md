@@ -1,7 +1,7 @@
 <!-- Profile README: GitHub supports Markdown, HTML details, links and animated images; not arbitrary JavaScript. -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:070B18,35:18264B,70:30204D,100:00AFCB&text=SUBH%20PANDEY&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20ideas%20into%20working%20software&descAlignY=60&descSize=16" width="100%" alt="Subh Pandey profile banner"/>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-profile-banner.svg" width="100%" alt="Animated cosmic developer profile banner"/>
 
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=CSE+%7C+AI+%26+ML+Student;Web+Developer+%7C+Problem+Solver;Exploring+Math%2C+Code+%26+Creative+Tech;Always+building.+Always+learning." alt="Animated introduction"/>
