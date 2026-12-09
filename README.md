@@ -30,7 +30,7 @@ I'm a Computer Science student focused on **AI & Machine Learning**, interested 
 - 🧮 Building browser-based mathematics and productivity applications.
 - 🎮 Experimenting with games, interfaces, and interactive experiences.
 - 🌱 Currently learning, building, testing, and improving one project at a time.
-- ✈️ A small influence: the Air Force values of discipline, precision, and commitment.
+- <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/aircraft.svg" width="18" height="18" alt="Minimal aircraft icon"/> A small influence: the Air Force values of discipline, precision, and commitment.
 
 <details>
 <summary><strong>🔎 A little more about how I build</strong> — click to expand</summary>
@@ -154,22 +154,14 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-<img src="./profile/stats.svg" alt="GitHub statistics" width="100%"/>
+  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/stats.svg" alt="GitHub statistics" width="48%"/>
 </a>
-</td>
-<td width="50%" align="center">
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories">
-<img src="./profile/top-langs.svg" alt="Most used languages" width="100%"/>
+  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/top-langs.svg" alt="Most used languages" width="48%"/>
 </a>
-</td>
-</tr>
-</table>
 
-<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&theme=dark&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&currStreakNum=E6EDF3&sideLabels=E6EDF3&sideNums=E6EDF3&dates=9CA3AF" alt="GitHub contribution streak" width="100%"/>
 
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Want%20to%20see%20what%20I'm%20building%3F-View%20repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Browse repositories"/></a>
 
@@ -183,7 +175,7 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 - **Top languages:** language distribution detected across public repositories; this is not a measure of skill.
 - **Contribution streak:** consecutive days with qualifying GitHub contributions.
 
-The first two cards are generated into this repository by GitHub Actions, rather than relying on a shared third-party image server.
+The first two cards are generated and stored in this repository by GitHub Actions.
 
 </details>
 
