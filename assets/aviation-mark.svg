@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="64" viewBox="0 0 160 64" role="img" aria-labelledby="title desc">
+<title id="title">Minimal aviation mark</title>
+<desc id="desc">A small cyan aircraft silhouette with a violet flight path on a midnight background.</desc>
+<rect x="1" y="1" width="158" height="62" rx="14" fill="#080D1B" stroke="#26334A"/>
+<path d="M20 43 C39 11 70 11 91 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+<path d="M103 14 L111 29 L137 38 Q140 40 137 42 L111 40 L105 53 Q103 56 101 53 L99 39 L81 36 Q77 35 81 32 L99 28 L101 15 Q102 11 103 14Z" fill="#00D4FF"/>
+<circle cx="23" cy="43" r="3" fill="#7C3AED"/>
+<path d="M20 52 H140" stroke="#334155" stroke-width="1"/>
+</svg>
