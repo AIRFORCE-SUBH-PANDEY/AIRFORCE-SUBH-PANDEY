@@ -154,8 +154,12 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY&show_icons=true&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=7C3AED&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AIRFORCE-SUBH-PANDEY&layout=compact&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=E5E7EB" alt="Most used languages"/>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AIRFORCE-SUBH-PANDEY&theme=github_dark" alt="Most used languages"/>
+</a>
 
 <img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
 
@@ -167,7 +171,7 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 <summary><strong>📌 What these panels show</strong></summary>
 <br/>
 
-- **GitHub stats:** public contribution and repository activity.
+- **GitHub stats:** public repository and contribution summary.
 - **Top languages:** language distribution detected across public repositories; this is not a measure of skill.
 - **Contribution streak:** consecutive days with qualifying GitHub contributions.
 
