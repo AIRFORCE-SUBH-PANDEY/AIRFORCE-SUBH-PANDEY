@@ -15,6 +15,8 @@
   <a href="#connect"><img src="https://img.shields.io/badge/05-Connect-111C3D?style=for-the-badge&logo=maildotru&logoColor=00D4FF" alt="Connect"/></a>
 </p>
 
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-universe-field.svg" width="100%" alt="Animated galaxy, solar system, multiverse and aircraft flight path"/>
+
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Explore repositories"/></a>
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
 
@@ -38,7 +40,7 @@ I'm a Computer Science student focused on **AI & Machine Learning**, interested 
 - 🧮 Building browser-based mathematics and productivity applications.
 - 🎮 Experimenting with games, interfaces, and interactive experiences.
 - 🌱 Currently learning, building, testing, and improving one project at a time.
-- <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/aircraft.svg" width="18" height="18" alt="Minimal aircraft icon"/> A small influence: the Air Force values of discipline, precision, and commitment.
+- ✈️ A small influence: the Air Force values of discipline, precision, and commitment.
 
 <details>
 <summary><strong>🔎 A little more about how I build</strong> — click to expand</summary>
