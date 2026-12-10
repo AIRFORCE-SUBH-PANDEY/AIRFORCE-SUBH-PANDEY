@@ -8,6 +8,15 @@
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
 </style></defs><rect width="1200" height="550" fill="url(#bg)"/><rect width="1200" height="550" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
+<!-- airforce-live-atmosphere-v1 -->
+<g>
+<circle cx="1000" cy="150" r="115" fill="#e9a64c" opacity=".10"><animate attributeName="r" values="95;125;95" dur="10s" repeatCount="indefinite"/></circle>
+<circle cx="1000" cy="150" r="76" fill="none" stroke="#f0bd69" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1000 36V264 M886 150H1114" stroke="#f0bd69" stroke-opacity=".25"/>
+<path d="M1000 150 L1000 38 A112 112 0 0 1 1088 80Z" fill="#f0b65e" opacity=".12"><animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="16s" repeatCount="indefinite"/></path>
+<path d="M0 190 Q160 125 330 175 T650 170 T1200 135" fill="none" stroke="#7ab8d3" stroke-width="34" stroke-opacity=".08"><animate attributeName="stroke-dashoffset" from="0" to="-300" dur="28s" repeatCount="indefinite"/></path>
+<path d="M0 205 Q160 140 330 190 T650 185 T1200 150" fill="none" stroke="#b7d9e8" stroke-width="2" stroke-opacity=".2" stroke-dasharray="16 24"><animate attributeName="stroke-dashoffset" from="0" to="240" dur="30s" repeatCount="indefinite"/></path>
+</g>
 <text x="64" y="75" class="eyebrow mono">01 / MISSION BRIEFING</text><text x="64" y="137" class="title">DISCIPLINE. PRECISION. PURPOSE.</text><path d="M64 163H1136" stroke="url(#gold)" stroke-width="2"/>
 <rect x="64" y="220" width="1072" height="240" rx="18" class="card"/>
 <text x="100" y="285" class="body">I build software that turns ideas into useful, interactive systems.</text>
