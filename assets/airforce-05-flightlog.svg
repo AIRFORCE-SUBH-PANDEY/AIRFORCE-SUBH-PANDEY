@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="560" viewBox="0 0 1200 560" role="img"><title>Subh Pandey — Air Force-inspired profile section</title><defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#06101b"/><stop offset=".55" stop-color="#142832"/><stop offset="1" stop-color="#050b12"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1b3440"/><stop offset="1" stop-color="#09151e"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#8d7041"/><stop offset=".5" stop-color="#f0d99e"/><stop offset="1" stop-color="#8d7041"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bc8ba" stroke-opacity=".12"/></pattern>
+<g id="crown" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"><path d="M-72 8L-58-25-28-5 0-47 28-5 58-25 72 8 60 34H-60Z"/><path d="M-60 18H60M-48 34H48"/><circle cx="-58" cy="-25" r="4" fill="#e8d39b"/><circle cx="0" cy="-47" r="4" fill="#e8d39b"/><circle cx="58" cy="-25" r="4" fill="#e8d39b"/></g>
+<g id="wings" fill="#a8c8bf" opacity=".75"><path d="M0 0C-55-36-120-44-185-28-122-12-75 2-22 14H0Z"/><path d="M0 0C55-36 120-44 185-28 122-12 75 2 22 14H0Z"/></g>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
+</style></defs><rect width="1200" height="560" fill="url(#bg)"/><rect width="1200" height="560" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
+<text x="64" y="70" class="eyebrow mono">04 / FLIGHT RECORD</text><text x="64" y="132" class="title">GITHUB FLIGHT LOG</text><path d="M64 158H1136" stroke="url(#gold)" stroke-width="2"/>
+<rect x="64" y="205" width="1072" height="245" rx="16" class="card"/>
+<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY"><text x="100" y="280" class="link" font-size="24">Profile &amp; public activity ↗</text></a>
+<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><text x="590" y="280" class="link" font-size="24">Repository inventory ↗</text></a>
+<a xlink:href="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY"><text x="100" y="345" class="link" font-size="21">GitHub statistics ↗</text></a>
+<a xlink:href="https://github-readme-stats.vercel.app/api/top-langs/?username=AIRFORCE-SUBH-PANDEY&amp;layout=compact"><text x="420" y="345" class="link" font-size="21">Language distribution ↗</text></a>
+<a xlink:href="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY"><text x="830" y="345" class="link" font-size="21">Contribution streak ↗</text></a>
+<text x="100" y="410" class="small">Live values are hosted by linked dashboards; they are not hard-coded in this artwork.</text>
+<path d="M64 485H1136" stroke="url(#gold)" stroke-width="2"/><g transform="translate(1050 520) scale(.5)"><use xlink:href="#wings"/><use xlink:href="#crown"/></g>
+<text x="64" y="530" class="eyebrow mono">CLOSING TRANSMISSION</text><text x="64" y="570" class="small">PLAN WITH CLARITY · BUILD WHAT MOVES YOU FORWARD · THANKS FOR VISITING</text></svg>
