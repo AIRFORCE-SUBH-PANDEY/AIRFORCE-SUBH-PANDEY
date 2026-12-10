@@ -1,0 +1,138 @@
+import os,json,urllib.request,datetime,html,pathlib,re,collections
+U="AIRFORCE-SUBH-PANDEY";T=os.environ["GITHUB_TOKEN"];API="https://api.github.com";H={"Authorization":f"Bearer {T}","Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}
+A=pathlib.Path("assets");L=A/"light";D=pathlib.Path("docs")
+for p in (A,L,D):p.mkdir(parents=True,exist_ok=True)
+def get(url):
+ q=urllib.request.Request(url,headers=H)
+ with urllib.request.urlopen(q,timeout=45) as r:return json.load(r)
+def gql(q,v):
+ q=urllib.request.Request("https://api.github.com/graphql",data=json.dumps({"query":q,"variables":v}).encode(),headers={**H,"Content-Type":"application/json"})
+ with urllib.request.urlopen(q,timeout=45) as r:d=json.load(r)
+ if d.get("errors"):raise RuntimeError(d["errors"])
+ return d["data"]
+def put(p,s):p.write_text(s,encoding="utf-8")
+def e(s):return html.escape(str(s or ""),quote=True)
+def md(n):
+ q=urllib.request.Request(f"{API}/repos/{U}/{n}/readme",headers={**H,"Accept":"application/vnd.github.raw+json"})
+ try:
+  with urllib.request.urlopen(q,timeout=20) as r:return r.read(30000).decode("utf-8","replace")
+ except Exception:return ""
+def summary(s,fallback):
+ out=[]
+ for x in (s or "").splitlines():
+  x=x.strip()
+  if not x or x.startswith(("#","-","*",">","|","[","!")):continue
+  x=" ".join(x.replace("**","").replace("__","").split())
+  if len(x)>25:out.append(x)
+  if len(" ".join(out))>180:break
+ return (" ".join(out) or fallback or "A software build; explore its source and documentation.")[:180]
+def colors(light):
+ return ("#EAF4FF","#B5D9F5","#D8EBFA","#F7FBFF","#102B4A","#315B7B","#9A6B0A","#3678A8") if light else ("#00308F","#287DB8","#06152D","#061B35","#F5FAFF","#C8E7FA","#E8C872","#A8E5FF")
+def start(w,h,title,light=False):
+ a,b,c,d,ink,muted,gold,line=colors(light)
+ return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{e(title)}"><title>{e(title)}</title><defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="{a}"/><stop offset=".55" stop-color="{b}"/><stop offset="1" stop-color="{c}"/></linearGradient><linearGradient id="panel"><stop stop-color="{d}"/><stop offset="1" stop-color="{c}"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="{line}" stroke-opacity=".18"/></pattern><style>
+text{{font-family:Arial,Helvetica,sans-serif}}.mono{{font-family:monospace;letter-spacing:3px}}.ink{{fill:{ink}}}.muted{{fill:{muted}}}.gold{{fill:{gold}}}.panel{{fill:url(#panel);stroke:{line};stroke-opacity:.8}}
+@keyframes rise{{from{{opacity:0;transform:translateY(15px)}}to{{opacity:1;transform:translateY(0)}}}}@keyframes spin{{to{{transform:rotate(360deg)}}}}@keyframes pulse{{50%{{opacity:.3;transform:scale(1.15)}}}}@keyframes drift{{50%{{transform:translateX(20px)}}}}@keyframes twinkle{{50%{{opacity:.18}}}}@keyframes scan{{to{{transform:translateY(150px);opacity:0}}}}@keyframes type{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0)}}}}
+.enter{{animation:rise .7s both}}.sweep{{transform-origin:center;animation:spin 8s linear infinite}}.pulse{{transform-origin:center;animation:pulse 3s ease-in-out infinite}}.drift{{animation:drift 12s ease-in-out infinite}}.twinkle{{animation:twinkle 2.4s ease-in-out infinite}}.scan{{animation:scan 4s linear infinite}}.type{{animation:type 3.2s steps(36,end) .3s both}}
+@media(prefers-reduced-motion:reduce){{*,*::before,*::after{{animation:none!important;transition:none!important}}}}
+</style></defs><rect width="{w}" height="{h}" fill="url(#sky)"/><rect width="{w}" height="{h}" fill="url(#grid)"/>'''
+def t(x,y,s,size=18,cl="ink",weight=400,extra=""):return f'<text x="{x}" y="{y}" class="{cl}" font-size="{size}" font-weight="{weight}" {extra}>{e(s)}</text>'
+def l(x,y,s):return t(x,y,s,13,"mono gold")
+def b(x,y,w,h):return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="20" class="panel"/>'
+def radar(x,y,r=100):return f'<g transform="translate({x} {y})" fill="none" stroke="#9ADFFF"><circle r="{r}"/><circle r="{r*.68}"/><circle r="{r*.35}"/><path d="M-{r+8} 0H{r+8}M0 -{r+8}V{r+8}"/><path d="M0 0L{r*.9} -{r*.4}A{r} {r} 0 0 1 {r*.9} {r*.4}Z" fill="#83DFFF" fill-opacity=".3" stroke="none" class="sweep"/><circle cx="35" cy="-26" r="4" fill="#E8C872" class="pulse"/></g>'
+profile=get(f"{API}/users/{U}");repos=[];page=1
+while True:
+ batch=get(f"{API}/users/{U}/repos?type=owner&per_page=100&sort=updated&page={page}")
+ repos += [r for r in batch if not r.get("fork") and r.get("size",0)>0 and r["name"]!=U]
+ if len(batch)<100:break
+ page+=1
+repos.sort(key=lambda x:x.get("pushed_at") or "",reverse=True);pinned=[]
+try:
+ q="query($l:String!){user(login:$l){pinnedItems(first:12,types:REPOSITORY){nodes{... on Repository{name isFork}}}}}"
+ pinned=[x["name"] for x in gql(q,{"l":U})["user"]["pinnedItems"]["nodes"] if x and not x.get("isFork")]
+except Exception:pass
+by={r["name"]:r for r in repos};chosen=[by[n] for n in pinned if n in by][:8] or repos[:8]
+lang=collections.Counter()
+for r in repos:
+ try:lang.update(get(r["languages_url"]))
+ except Exception:pass
+projects=[]
+for r in chosen:
+ projects.append({"name":r["name"],"title":r["name"].replace("-"," ").replace("_"," ").replace(".py","").title(),"url":r["html_url"],"description":summary(md(r["name"]),r.get("description")),"language":r.get("language") or "MULTI","tech":[r.get("language") or "MULTI"],"role":"APPLICATION / SOFTWARE"})
+now=datetime.datetime.now(datetime.timezone.utc);since=now-datetime.timedelta(days=365)
+q="query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){followers{totalCount} contributionsCollection(from:$f,to:$t){totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}}}}"
+u=gql(q,{"l":U,"f":since.isoformat().replace("+00:00","Z"),"t":now.isoformat().replace("+00:00","Z")})["user"];cc=u["contributionsCollection"];weeks=cc["contributionCalendar"]["weeks"];days=[d for w in weeks for d in w["contributionDays"]];daily={d["date"]:d["contributionCount"] for d in days}
+streak=run=longest=0
+for d in days:run=run+1 if d["contributionCount"] else 0;longest=max(longest,run)
+cur=now.date()
+if daily.get(cur.isoformat(),0)==0:cur-=datetime.timedelta(days=1)
+while daily.get(cur.isoformat(),0)>0:streak+=1;cur-=datetime.timedelta(days=1)
+top=[{"name":k,"bytes":v} for k,v in lang.most_common(8)]
+tele={"updated_at":now.isoformat(),"total_contributions":cc["contributionCalendar"]["totalContributions"],"commits":cc["totalCommitContributions"],"pull_requests":cc["totalPullRequestContributions"],"followers":u["followers"]["totalCount"],"current_streak":streak,"longest_streak":longest,"top_languages":top,"contribution_weeks":[[{"date":d["date"],"count":d["contributionCount"]} for d in w["contributionDays"]] for w in weeks],"projects":projects,"repositories_count":len(repos)}
+tele["additional_repositories"]=[{"name":r["name"],"url":r["html_url"],"description":summary(md(r["name"]),r.get("description"))} for r in repos if r["name"] not in {p["name"] for p in projects}]
+def hero(light=False):
+ s=start(1200,680,"Personal flight dossier",light)
+ s+='<g fill="#F8F4E7" opacity=".6"><circle cx="810" cy="90" r="2" class="twinkle"/><circle cx="990" cy="70" r="2" class="twinkle"/><circle cx="1140" cy="150" r="2" class="twinkle"/></g><circle cx="1020" cy="145" r="72" fill="#FFE9B0" opacity=".72" class="pulse"/><g class="drift" fill="#D9F2FF" opacity=".2"><path d="M760 220q20-22 42 0q24-28 52 0h-94z"/><path d="M1020 280q18-20 40 0q24-25 48 0h-88z"/></g><path d="M700 340Q850 240 1170 210" fill="none" stroke="#E8C872" stroke-width="2" stroke-dasharray="5 12"><animate attributeName="stroke-dashoffset" from="0" to="-120" dur="5s" repeatCount="indefinite"/></path><g><animateMotion dur="12s" repeatCount="indefinite" path="M700 340 Q880 215 1140 195"/><g transform="scale(.72)" fill="#06172F" stroke="#BDEBFF" stroke-width="2"><path d="M-100 0L-28 -9L-7 -70L8 -72L7 -12L100 0L112 8L8 17L-3 62L-17 64L-28 18L-100 7Z"/></g></g><g transform="translate(1065 490)" class="pulse"><circle r="48" fill="none" stroke="#E8C872" stroke-width="8"/><circle r="34" fill="none" stroke="#F5FAFF" stroke-width="8"/><circle r="20" fill="none" stroke="#83CFF2" stroke-width="8"/></g>'
+ s+=l(64,62,"PERSONAL FLIGHT DOSSIER / ENGINEERING")+t(64,155,"PERSONAL FLIGHT",52,"ink",800)+t(64,215,"DOSSIER",52,"ink",800)+t(68,264,"SOFTWARE DEVELOPER / BACKEND /",16,"mono muted")+t(68,291,"SECURITY TOOLING / APPLIED AI",16,"mono muted")+t(68,340,"BREAK. LEARN. REBUILD. AIM HIGH.",22,"ink",700,'class="type ink"')
+ s+=b(64,390,625,118)+l(92,426,"FLIGHT PROFILE")+t(92,470,"Bengaluru, India | CSE '30 @ PES University",22)+f'<path d="M64 560H1136" stroke="{colors(light)[6]}"/>'+l(64,604,"NABHAH SPRISHAM DEEPTAM")+f'<rect x="790" y="578" width="346" height="66" rx="33" fill="{colors(light)[6]}"/>'+t(963,620,"ENTER THE HANGAR  ↘",18,"",800,'fill="#09264A" text-anchor="middle"/>')+"</svg>"
+ return s
+def briefing(light=False):
+ return start(1200,590,"01 Mission briefing",light)+l(64,62,"01 / MISSION BRIEFING")+t(64,130,"DISCIPLINE. PRECISION. PURPOSE.",42,"ink",800)+b(64,190,680,300)+l(96,238,"THE BRIEF")+t(96,292,"Build in public. Learn by shipping.",25)+t(96,342,"Backend systems, thoughtful frontends,",19,"muted")+t(96,376,"security tooling and applied AI.",19,"muted")+t(96,438,"PROTOTYPE / TEST / ITERATE / DOCUMENT",13,"gold",700,'class="mono gold"')+b(780,190,356,300)+radar(958,325,112)+t(958,458,"ADAPTABILITY",13,"gold",700,'text-anchor="middle"')+t(958,482,"TEAMWORK · RESPONSIBILITY",12,"muted",400,'text-anchor="middle"')+l(64,550,"BUILD WITH CLARITY / OWN THE OUTCOME")+"</svg>"
+def arsenal(light=False):
+ s=start(1200,760,"02 Technical arsenal",light)+l(64,60,"02 / FLIGHT SYSTEMS")+t(64,122,"TECHNICAL ARSENAL",44,"ink",800)
+ groups=[("LANGUAGES",["Python","C","SQL","HTML5","JavaScript"]),("SECURITY",["OpenSSL","Keycloak","Let's Encrypt","nginx"]),("TOOLS",["Git","Docker","pytest","Linux","Bash","FastAPI","GitHub"]),("AI / ML",["LangGraph","Ollama"])]
+ pos=[(64,170,520),(616,170,520),(64,445,520),(616,445,520)]
+ for gi,(name,items) in enumerate(groups):
+  x,y,w=pos[gi];s+=b(x,y,w,240)+l(x+24,y+38,name);cols=3 if len(items)>4 else 2
+  for i,item in enumerate(items):
+   xx=x+22+(i%cols)*((w-54)/cols);yy=y+70+(i//cols)*75;delay=(gi*5+i)*.1
+   s+=f'<g class="enter" style="animation-delay:{delay:.2f}s">{b(xx,yy,(w-70)/cols,58)}<circle cx="{xx+18}" cy="{yy+29}" r="4" fill="#78E3B0" class="pulse"/>'+t(xx+32,yy+36,item,15,"ink",700)+"</g>"
+  s+=f'<circle cx="{x+w-28}" cy="{y+28}" r="5" fill="#78E3B0" class="pulse"/>'
+ return s+l(64,730,"KNOWN STACK ONLY / NO INFERRED PROFICIENCY SCORES")+"</svg>"
+def project_svg(pr,i,light=False):
+ p=colors(light);s=start(600,260,pr["title"],light)+b(8,8,584,244)+f'<path d="M26 70V26H70M530 26H574V70M26 190V234H70M530 234H574V190" fill="none" stroke="{p[6]}" stroke-width="2.5" class="pulse"/>'
+ s+=l(34,48,f'{i:02d} / {pr["role"]}')+t(34,98,pr["title"][:34],26,"ink",800)
+ words=pr["description"].split();lines=[];line=""
+ for word in words:
+  if len(line)+len(word)+1>64 and line:lines.append(line);line=word
+  else:line=(line+" "+word).strip()
+ if line:lines.append(line)
+ for j,line in enumerate(lines[:2]):s+=t(34,137+j*24,line,15,"muted")
+ s+=t(34,211," / ".join(pr["tech"]).upper(),12,"gold",700,'class="mono gold"')+'<path d="M500 206h35m-10 -10l10 10l-10 10" fill="none" stroke="'+p[6]+'" stroke-width="2.5"><animateTransform attributeName="transform" type="translate" values="0 0;7 0;0 0" dur="1.5s" repeatCount="indefinite"/></path><path d="M12 24H588" stroke="#BCEBFF" class="scan"/>'
+ return s+"</svg>"
+def flightlog(light=False):
+ return start(1200,520,"04 GitHub flight log",light)+l(64,60,"04 / FLIGHT RECORD")+t(64,122,"GITHUB FLIGHT LOG",44,"ink",800)+b(64,160,500,290)+radar(315,302,112)+b(610,160,526,128)+l(650,205,"CODE & REPOSITORIES")+t(650,250,"OPEN THE HANGAR  ↗",19,"gold",700)+b(610,322,526,128)+l(650,366,"CONTRIBUTION RECORD")+t(650,411,"VIEW FLIGHT TELEMETRY  ↗",19,"gold",700)+l(64,488,"ALTITUDE / HEADING / POSITION — VISUAL INSTRUMENTATION")+"</svg>"
+def telemetry_svg(light=False):
+ s=start(1200,740,"Live flight telemetry",light)+l(64,60,"05 / LIVE FLIGHT TELEMETRY")+t(64,120,"LIVE FLIGHT TELEMETRY",44,"ink",800)
+ vals=[("CONTRIBUTIONS",tele["total_contributions"]),("CURRENT STREAK",streak),("LONGEST STREAK",longest),("COMMITS",tele["commits"]),("PULL REQUESTS",tele["pull_requests"]),("FOLLOWERS",tele["followers"])]
+ for i,(name,val) in enumerate(vals):
+  x=64+(i%3)*366;y=150+(i//3)*112;s+=b(x,y,338,92)+l(x+20,y+31,name)+t(x+20,y+73,f"{val:,}",30,"ink",800)
+ s+=b(64,390,1072,250)+l(92,430,"CONTRIBUTION ACTIVITY / LAST 52 WEEKS")
+ for wi,week in enumerate(weeks[-52:]):
+  for di,day in enumerate(week["contributionDays"]):
+   c=day["contributionCount"];op=.14 if not c else min(.95,.28+c*.12);x=96+wi*19;y=458+di*22
+   s+=f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="#79D5F4" opacity="{op:.2f}"><animate attributeName="opacity" values="{op:.2f};{min(1,op+.15):.2f};{op:.2f}" dur="4s" begin="{wi%10*.1:.1f}s" repeatCount="indefinite"/></rect>'
+ s+=l(64,686,"TOP LANGUAGES / REPOSITORY BYTE COUNTS")
+ for i,item in enumerate(top[:6]):
+  x=64+i*180;w=140*item["bytes"]/max([z["bytes"] for z in top] or [1]);s+=t(x,716,item["name"],13,"ink",700)+f'<rect x="{x}" y="725" width="140" height="7" rx="3" fill="#153B61" opacity=".6"/><rect x="{x}" y="725" width="{w:.1f}" height="7" rx="3" fill="#E8C872"><animate attributeName="width" from="0" to="{w:.1f}" dur="1.2s" fill="freeze"/></rect>'
+ return s+"</svg>"
+def contact_card(title,url,light=False):
+ p=colors(light);s=start(520,138,title,light)+b(4,4,512,130)+f'<circle cx="66" cy="69" r="22" fill="none" stroke="{p[6]}" stroke-width="3" class="pulse"/><circle cx="66" cy="69" r="36" fill="none" stroke="{p[6]}" stroke-opacity=".55"><animate attributeName="r" values="27;44;27" dur="3s" repeatCount="indefinite"/></circle>'+t(120,80,title,27,"ink",800,'letter-spacing="4"')+f'<a xlink:href="{url}"><rect x="4" y="4" width="512" height="130" fill="transparent"/></a></svg>'
+for light,folder in [(False,A),(True,L)]:
+ for name,fn in [("hero",hero),("briefing",briefing),("arsenal",arsenal),("flightlog",flightlog),("telemetry",telemetry_svg)]:
+  put(folder/(name+".svg"),fn(light))
+ put(folder/"hangar.svg",start(1200,220,"03 The hangar",light)+l(64,65,"03 / ENGINEERING HANGAR")+t(64,135,"THE HANGAR",48,"ink",800)+t(66,178,"NUMBERED BUILDS / README SUMMARIES / SELECTED PUBLIC WORK",14,"mono muted")+"</svg>")
+ put(folder/"contact-github.svg",contact_card("GITHUB","https://github.com/"+U,light))
+ put(folder/"contact-linkedin.svg",contact_card("LINKEDIN","https://www.linkedin.com/in/sai-hiren-075669451",light))
+ for i,pr in enumerate(projects,1):
+  slug=re.sub("[^a-z0-9]+","-",pr["name"].lower()).strip("-")
+  put(folder/f"project-{slug}.svg",project_svg(pr,i,light));pr["asset"]=f"project-{slug}.svg"
+ put(folder/"nav-briefing.svg",start(210,54,"BRIEFING",light)+b(2,2,206,50)+t(105,34,"BRIEFING",13,"gold",700,'text-anchor="middle" class="mono gold"')+"</svg>")
+ put(folder/"nav-arsenal.svg",start(210,54,"ARSENAL",light)+b(2,2,206,50)+t(105,34,"ARSENAL",13,"gold",700,'text-anchor="middle" class="mono gold"')+"</svg>")
+ put(folder/"nav-hangar.svg",start(210,54,"HANGAR",light)+b(2,2,206,50)+t(105,34,"HANGAR",13,"gold",700,'text-anchor="middle" class="mono gold"')+"</svg>")
+ put(folder/"nav-flightlog.svg",start(210,54,"FLIGHT LOG",light)+b(2,2,206,50)+t(105,34,"FLIGHT LOG",13,"gold",700,'text-anchor="middle" class="mono gold"')+"</svg>")
+ put(folder/"nav-contact.svg",start(210,54,"CONTACT",light)+b(2,2,206,50)+t(105,34,"CONTACT",13,"gold",700,'text-anchor="middle" class="mono gold"')+"</svg>")
+divider=start(1200,92,"Runway divider")+'<path d="M20 46H1180" stroke="#D5EDFF" stroke-opacity=".4" stroke-width="2"/><path d="M20 46H1180" stroke="#E8C872" stroke-width="4" stroke-dasharray="22 26"><animate attributeName="stroke-dashoffset" from="0" to="-96" dur="3s" repeatCount="indefinite"/></path><circle cx="28" cy="46" r="5" fill="#F6E5B8" class="pulse"/><circle cx="1172" cy="46" r="5" fill="#F6E5B8" class="pulse"/></svg>'
+put(A/"runway.svg",divider);put(L/"runway.svg",divider.replace("#00308F","#EAF4FF"))
+tele["projects"]=projects;put(D/"telemetry.json",json.dumps(tele,indent=2))
+print(f"Generated {len(repos)} non-empty repositories, {len(projects)} project cards, telemetry.")
