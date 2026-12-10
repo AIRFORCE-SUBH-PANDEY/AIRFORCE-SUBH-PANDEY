@@ -90,8 +90,6 @@ Building in public across backend, frontend, security tooling and applied AI. Fo
 
 [![GITHUB](https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/contact-github.svg)](https://github.com/AIRFORCE-SUBH-PANDEY) [![LINKEDIN](https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/contact-linkedin.svg)](https://www.linkedin.com/in/sai-hiren-075669451)
 
-**NABHAH SPRISHAM DEEPTAM**
-
-_Aviation inspired. Not an official Indian Air Force account._
+![Aviation inspired closing panel](https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/contact-footer.svg)
 
 [↑ BACK TO TOP](#top)
