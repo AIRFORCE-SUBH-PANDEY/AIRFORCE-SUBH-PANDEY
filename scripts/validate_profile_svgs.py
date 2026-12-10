@@ -59,14 +59,20 @@ for url in sorted(image_urls):
     elif url.lower().endswith(".svg"):
         fetch_image(url, "external README SVG")
 
-svg_paths = sorted((ROOT / "assets").rglob("*.svg"))
+# Only SVGs actually embedded by this profile README are presentation-critical.
+svg_relpaths = set()
+for url in re.findall(r"!\[[^\]]*\]\((https://raw\.githubusercontent\.com/[^)]+\.svg)\)", readme):
+    prefix = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/main/"
+    if url.startswith(prefix):
+        svg_relpaths.add(url[len(prefix):])
+svg_paths = sorted(ROOT / rel for rel in svg_relpaths)
 if not svg_paths:
     fail("No SVG files found under assets/")
 for path in svg_paths:
     rel = path.relative_to(ROOT).as_posix()
     data = path.read_bytes()
     print(f"\n{rel} ({len(data)} bytes)")
-    if data.startswith(b"\\xef\\xbb\\xbf"):
+    if data.startswith(bytes.fromhex("efbbbf")):
         fail(f"{rel}: UTF-8 BOM")
     if data.lstrip().startswith(b"```") or data.rstrip().endswith(b"```"):
         fail(f"{rel}: Markdown code fence in SVG")
@@ -112,7 +118,7 @@ for path in svg_paths:
     # Render a PNG in memory; this catches SVG features unsupported by common renderers.
     try:
         png = cairosvg.svg2png(bytestring=data, output_width=1200)
-        if not png.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or len(png) < 100:
+        if not png.startswith(bytes.fromhex("89504e470d0a1a0a")) or len(png) < 100:
             fail(f"{rel}: CairoSVG produced an invalid/empty PNG")
         else:
             print(f"XML PASS · PNG RENDER PASS ({len(png)} bytes)")
@@ -127,4 +133,4 @@ if errors:
         print(" -", error)
     raise SystemExit(1)
 
-print(f"\nSUCCESS: {len(svg_paths)} SVG files passed XML, safety, size, HTTP and PNG-render checks.")
+print(f"\nSUCCESS: {len(svg_paths)} README-referenced SVG files passed XML, safety, size, HTTP and PNG-render checks.")
