@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#030910"/><stop offset=".5" stop-color="#10252D"/><stop offset="1" stop-color="#1D332E"/></linearGradient><pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#91BFC6" stroke-opacity=".1"/></pattern></defs>
+<rect width="1600" height="420" fill="url(#b)"/><rect width="1600" height="420" fill="url(#g)"/>
+<path d="M0 330Q380 220 740 300T1600 180" fill="none" stroke="#86B6C5" stroke-opacity=".3" stroke-width="2"/><path d="M0 350Q380 240 740 320T1600 200" fill="none" stroke="#C4A86B" stroke-opacity=".25" stroke-width="1" stroke-dasharray="8 12"/>
+<g transform="translate(1110 40) rotate(-15)" fill="#C8D9D9" opacity=".8"><path d="M0 155L95 130L235 0L255 0L220 135L390 165L390 182L220 174L175 275L150 275L140 174L0 190L-55 220L-70 210L-25 164L-70 115L-55 105Z"/></g>
+<text x="82" y="105" fill="#D4B77B" font-family="Arial,sans-serif" font-size="18" letter-spacing="8">FINAL TRANSMISSION / 005</text><text x="78" y="205" fill="#F2F1E9" font-family="Arial,sans-serif" font-size="68" font-weight="700">AIM HIGH. BUILD WITH PURPOSE.</text><text x="84" y="265" fill="#B4D3D7" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">AVIATION INSPIRED • ENGINEERING DRIVEN</text>
+<g transform="translate(85 325)"><rect width="160" height="5" fill="#FF9933"/><rect x="160" width="160" height="5" fill="#F3F3E8"/><rect x="320" width="160" height="5" fill="#138808"/></g>
+</svg>
