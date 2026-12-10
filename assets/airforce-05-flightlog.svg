@@ -1,20 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1020" viewBox="0 0 1200 1020" role="img"><title>Subh Pandey — Indian Air Force inspired profile</title><defs>
-<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#06101b"/><stop offset=".55" stop-color="#142832"/><stop offset="1" stop-color="#050b12"/></linearGradient>
+<linearGradient id="bg" x2="0" y2="1"><stop offset="0" stop-color="#26318d"/><stop offset=".55" stop-color="#3656c6"/><stop offset="1" stop-color="#597fdf"/></linearGradient>
 <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1b3440"/><stop offset="1" stop-color="#09151e"/></linearGradient>
 <linearGradient id="gold"><stop stop-color="#8d7041"/><stop offset=".5" stop-color="#f0d99e"/><stop offset="1" stop-color="#8d7041"/></linearGradient>
-<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bc8ba" stroke-opacity=".12"/></pattern>
-<style>text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}</style></defs><rect width="1200" height="1020" fill="url(#bg)"/><rect width="1200" height="1020" fill="url(#grid)"/><path d="M0 0H1200V160Q800 80 500 190T0 160Z" fill="#1b4a5b" opacity=".2"/>
-<!-- airforce-live-atmosphere-v1 -->
-<g>
-<circle cx="1000" cy="150" r="115" fill="none" stroke="#49b9d8" stroke-opacity=".28" stroke-width="2"/>
-<circle cx="1000" cy="150" r="82" fill="none" stroke="#49b9d8" stroke-opacity=".24" stroke-width="2"/>
-<circle cx="1000" cy="150" r="48" fill="none" stroke="#49b9d8" stroke-opacity=".2" stroke-width="2"/>
-<path d="M885 150H1115 M1000 35V265" stroke="#65c9e5" stroke-opacity=".22"/>
-<path d="M1000 150 L1000 35 A115 115 0 0 1 1080 67Z" fill="#42b6e0" opacity=".17"><animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="9s" repeatCount="indefinite"/></path>
-<circle cx="1000" cy="150" r="7" fill="#d9c27e"><animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/></circle>
-<path d="M0 300 Q180 260 340 300 T680 280 T1200 250" fill="none" stroke="#35a9c8" stroke-width="2" stroke-opacity=".3" stroke-dasharray="10 18"><animate attributeName="stroke-dashoffset" from="0" to="-280" dur="12s" repeatCount="indefinite"/></path>
-<g fill="#6dd9ed"><circle cx="140" cy="300" r="4"><animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/></circle><circle cx="340" cy="300" r="4"><animate attributeName="opacity" values="1;.1;1" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="680" cy="280" r="4"><animate attributeName="opacity" values=".1;1;.1" dur="3.1s" repeatCount="indefinite"/></circle></g>
-</g>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#d8f4ff" stroke-opacity=".20"/></pattern>
+<style>
+a.hotspot rect{fill:#f5d98a;stroke:#fff2c6;stroke-width:2;transition:fill .2s,stroke-width .2s}a.hotspot text{fill:#102b4b;font-size:17px;font-weight:bold;letter-spacing:1px}a.hotspot:hover rect{fill:#fff4c7;stroke-width:4}a.hotspot:hover text{fill:#061a2d}
+text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}</style></defs><rect width="1200" height="1020" fill="url(#bg)"/><rect width="1200" height="1020" fill="url(#grid)"/><path d="M0 0H1200V160Q800 80 500 190T0 160Z" fill="#8bdcff" opacity=".22"/>
+<!-- airforce-live-atmosphere-v2 -->
+<g pointer-events="none"><circle cx="1000" cy="150" r="165" fill="#9cbaff" opacity=".10"><animate attributeName="r" values="145;180;145" dur="8s" repeatCount="indefinite"/></circle><circle cx="1000" cy="150" r="130" fill="none" stroke="#b9d8ff" stroke-width="3" opacity=".45"/><circle cx="1000" cy="150" r="95" fill="none" stroke="#b9d8ff" stroke-width="2" opacity=".4"/><path d="M1000 150L1000 20A130 130 0 0 1 1115 90Z" fill="#a8d5ff" opacity=".25"><animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="8s" repeatCount="indefinite"/></path><path d="M0 325Q180 250 340 305T680 280T1200 235" fill="none" stroke="#a9eaff" stroke-width="4" stroke-dasharray="12 18" opacity=".55"><animate attributeName="stroke-dashoffset" from="0" to="-300" dur="11s" repeatCount="indefinite"/></path></g>
+
 <text x="64" y="80" class="eyebrow mono">04 / FLIGHT RECORD</text><text x="64" y="145" class="title">LIVE GITHUB FLIGHT LOG</text><path d="M64 175H1136" stroke="url(#gold)" stroke-width="2"/>
 <rect x="64" y="210" width="520" height="270" rx="18" class="card"/><rect x="616" y="210" width="520" height="270" rx="18" class="card"/>
 <text x="95" y="255" class="eyebrow mono">MISSION METRICS / OVERVIEW</text><text x="647" y="255" class="eyebrow mono">CODE DISTRIBUTION</text>
@@ -50,4 +44,4 @@
 <text x="95" y="865" class="eyebrow mono">TRANSMISSION / CONNECT</text>
 <a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY"><text x="95" y="905" class="link" font-size="21">GITHUB PROFILE ↗</text></a>
 <a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><text x="430" y="905" class="link" font-size="21">ALL REPOSITORIES ↗</text></a>
-<text x="64" y="980" class="small">Live cards are supplied by GitHub Readme Stats and Activity Graph services; refresh may be cached by those services.</text></svg>
+<text x="64" y="980" class="small">Live cards are supplied by GitHub Readme Stats and Activity Graph services; refresh may be cached by those services.</text><a class="hotspot" href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><rect x="890" y="40" width="245" height="48" rx="24"/><text x="1012" y="70" text-anchor="middle">EXPLORE HANGAR ↗</text></a></svg>
