@@ -9,19 +9,8 @@
 <text x="70" y="245" font-size="27" class="teal mono">COMPUTER SCIENCE · AI &amp; MACHINE LEARNING</text>
 <text x="70" y="300" class="body">THINK LIKE AN ENGINEER. BUILD WITH PRECISION. AIM HIGH.</text>
 <rect x="64" y="345" width="1072" height="300" rx="20" class="card"/>
-<text x="100" y="395" class="eyebrow mono">INDIAN AIR FORCE / CREST</text>
-<g transform="translate(560 365)" fill="#d9b75f" stroke="#f0d99e" stroke-width="2" stroke-linejoin="round">
-<!-- Ashoka Lion Capital-inspired crown above the wings -->
-<path d="M-61 20 Q-68 -2 -52 -15 Q-38 -27 -24 -12 Q-12 -29 0 -15 Q12 -29 24 -12 Q38 -27 52 -15 Q68 -2 61 20 L48 32 L-48 32Z"/>
-<path d="M-53 23 Q-70 31 -66 45 L-48 52 L-32 44 L-16 52 L0 44 L16 52 L32 44 L48 52 L66 45 Q70 31 53 23Z"/>
-<path d="M-73 54H73L62 66H-62Z"/>
-<path d="M-54 67H54L45 78H-45Z"/>
-<circle cx="-35" cy="2" r="8" fill="#102d3a"/><circle cx="0" cy="-1" r="8" fill="#102d3a"/><circle cx="35" cy="2" r="8" fill="#102d3a"/>
-<path d="M-42 9L-28 9 M-7 7L7 7 M28 9L42 9" stroke="#102d3a" stroke-width="3"/>
-<path d="M-24 79H24L18 87H-18Z"/>
-<circle cx="0" cy="83" r="10" fill="#102d3a" stroke="#d9b75f"/>
-<path d="M0 74V92 M-9 83H9 M-6 77L6 89 M6 77L-6 89" stroke="#d9b75f" stroke-width="1.5"/>
-</g><g transform="translate(560 535) scale(.8)">
+<text x="100" y="395" class="eyebrow mono">INDIAN AIR FORCE / NATIONAL EMBLEM & CREST</text>
+<g transform="translate(560 535) scale(.8)">
 <circle r="139" fill="#0b1b27" stroke="#d9b75f" stroke-width="9"/>
 <circle r="125" fill="none" stroke="#6da7a1" stroke-width="2" stroke-dasharray="3 8" opacity=".8"/>
 <circle r="108" fill="#102d3a" stroke="#d9b75f" stroke-width="5"/>
@@ -36,6 +25,34 @@
 <path d="M-30 132Q0 112 30 132L18 151L-18 151Z" fill="#d9b75f"/>
 <g fill="#f0d99e" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" text-anchor="middle"><text y="-166">INDIAN AIR FORCE</text><text y="178">NABHAH SPRISHAM DEEPTAM</text></g>
 </g>
+<g transform="translate(520 430) scale(.72)" fill="#d9b75f" stroke="#f0d99e" stroke-width="3" stroke-linejoin="round">
+<!-- Four-lion Ashoka capital silhouette, deliberately prominent -->
+<path d="M-94 38 Q-104 12 -83 -8 Q-67 -23 -48 -10 Q-34 -35 -12 -20 Q0 -43 12 -20 Q34 -35 48 -10 Q67 -23 83 -8 Q104 12 94 38 L72 53H-72Z"/>
+<path d="M-79 4 Q-99 -13 -88 -36 Q-77 -57 -55 -48 Q-50 -74 -27 -70 Q-10 -67 0 -49 Q10 -67 27 -70 Q50 -74 55 -48 Q77 -57 88 -36 Q99 -13 79 4" fill="none"/>
+<g fill="#102d3a" stroke="none">
+<circle cx="-58" cy="-20" r="6"/><circle cx="-28" cy="-28" r="6"/><circle cx="0" cy="-26" r="6"/><circle cx="28" cy="-28" r="6"/><circle cx="58" cy="-20" r="6"/>
+</g>
+<path d="M-84 53H84L72 69H-72Z"/>
+<path d="M-64 69H64L54 84H-54Z"/>
+<path d="M-46 84H46L36 98H-36Z"/>
+<path d="M-25 98H25L17 112H-17Z"/>
+<circle cx="0" cy="119" r="16" fill="#102d3a"/>
+<circle cx="0" cy="119" r="10" fill="none" stroke="#d9b75f" stroke-width="2"/>
+<path d="M0 108V130 M-11 119H11 M-8 111L8 127 M8 111L-8 127" stroke="#d9b75f" stroke-width="2"/>
+</g><g transform="translate(520 605) scale(.55)">
+<circle r="139" fill="#0b1b27" stroke="#d9b75f" stroke-width="9"/>
+<circle r="125" fill="none" stroke="#6da7a1" stroke-width="2" stroke-dasharray="3 8" opacity=".8"/>
+<circle r="108" fill="#102d3a" stroke="#d9b75f" stroke-width="5"/>
+<circle r="88" fill="#081722" stroke="#6da7a1" stroke-opacity=".55" stroke-width="2"/>
+<path d="M-190 -5 Q-244 -42 -282 -111 Q-239 -91 -207 -104 Q-163 -87 -132 -62 Q-92 -47 -53 -27 L-18 -8 L0 5 L18 -8 L53 -27 Q92 -47 132 -62 Q163 -87 207 -104 Q239 -91 282 -111 Q244 -42 190 -5 Q149 -32 115 -22 Q75 -10 43 14 L0 34 L-43 14 Q-75 -10 -115 -22 Q-149 -32 -190 -5Z" fill="#d9b75f" stroke="#f0d99e" stroke-width="3"/>
+<path d="M-205 -17L-254 -83 M-171 -10L-220 -68 M-135 -2L-184 -52 M-99 8L-146 -34 M205 -17L254 -83 M171 -10L220 -68 M135 -2L184 -52 M99 8L146 -34" fill="none" stroke="#795e32" stroke-width="7" stroke-linecap="round"/>
+<path d="M-25 -13L-34 50L-15 39L0 69L15 39L34 50L25 -13Z" fill="#d9b75f" stroke="#f0d99e" stroke-width="2"/>
+<path d="M-18 55L-29 83L-7 74L0 94L7 74L29 83L18 55Z" fill="#b92f2b" stroke="#e5b85d" stroke-width="2"/>
+<path d="M-48 -112L-36 -140L-18 -125L0 -153L18 -125L36 -140L48 -112L28 -96L-28 -96Z" fill="#d9b75f" stroke="#f0d99e" stroke-width="3"/>
+<path d="M-17 -95L-14 -75L0 -82L14 -75L17 -95" fill="#b92f2b"/>
+<path d="M-105 92Q-70 121 -28 108L-17 130Q-71 151 -128 120Z M105 92Q70 121 28 108L17 130Q71 151 128 120Z" fill="#d9b75f" stroke="#f0d99e" stroke-width="2"/>
+<path d="M-30 132Q0 112 30 132L18 151L-18 151Z" fill="#d9b75f"/>
+<g fill="#f0d99e" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" text-anchor="middle"><text y="-166">INDIAN AIR FORCE</text><text y="178">NABHAH SPRISHAM DEEPTAM</text></g>
 <text x="740" y="465" class="body">नभः स्पृशं दीप्तम्</text><text x="740" y="505" class="gold" font-size="20">TOUCH THE SKY WITH GLORY</text>
 <text x="740" y="555" class="small">A symbol of the Indian Air Force.</text>
 <text x="740" y="585" class="small">Used here as an inspirational reference.</text>
