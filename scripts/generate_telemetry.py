@@ -118,6 +118,7 @@ def telemetry_svg(light=False):
  return s+"</svg>"
 def contact_card(title,url,light=False):
  p=colors(light);s=start(520,138,title,light)+b(4,4,512,130)+f'<circle cx="66" cy="69" r="22" fill="none" stroke="{p[6]}" stroke-width="3" class="pulse"/><circle cx="66" cy="69" r="36" fill="none" stroke="{p[6]}" stroke-opacity=".55"><animate attributeName="r" values="27;44;27" dur="3s" repeatCount="indefinite"/></circle>'+t(120,80,title,27,"ink",800,'letter-spacing="4"')+f'<a xlink:href="{url}"><rect x="4" y="4" width="512" height="130" fill="transparent"/></a></svg>'
+ return s
 for light,folder in [(False,A),(True,L)]:
  for name,fn in [("hero",hero),("briefing",briefing),("arsenal",arsenal),("flightlog",flightlog),("telemetry",telemetry_svg)]:
   put(folder/(name+".svg"),fn(light))
