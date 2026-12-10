@@ -42,7 +42,7 @@
 </table>
 <details>
 <summary><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/additional-records.svg"><img src="./assets/additional-records.svg" width="100%" alt="Additional hangar records"/></picture></summary>
-- [Taskflow](https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py) — a Python task and priority organizer.
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-taskflow-py.svg"><img src="./assets/project-taskflow-py.svg" width="100%" alt="Taskflow project card"/></picture></a>
 </details>
 </details>
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
