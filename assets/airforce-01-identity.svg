@@ -10,7 +10,18 @@
 <text x="70" y="300" class="body">THINK LIKE AN ENGINEER. BUILD WITH PRECISION. AIM HIGH.</text>
 <rect x="64" y="345" width="1072" height="300" rx="20" class="card"/>
 <text x="100" y="395" class="eyebrow mono">INDIAN AIR FORCE / CREST</text>
-<g transform="translate(560 523)">
+<g transform="translate(560 365)" fill="#d9b75f" stroke="#f0d99e" stroke-width="2" stroke-linejoin="round">
+<!-- Ashoka Lion Capital-inspired crown above the wings -->
+<path d="M-61 20 Q-68 -2 -52 -15 Q-38 -27 -24 -12 Q-12 -29 0 -15 Q12 -29 24 -12 Q38 -27 52 -15 Q68 -2 61 20 L48 32 L-48 32Z"/>
+<path d="M-53 23 Q-70 31 -66 45 L-48 52 L-32 44 L-16 52 L0 44 L16 52 L32 44 L48 52 L66 45 Q70 31 53 23Z"/>
+<path d="M-73 54H73L62 66H-62Z"/>
+<path d="M-54 67H54L45 78H-45Z"/>
+<circle cx="-35" cy="2" r="8" fill="#102d3a"/><circle cx="0" cy="-1" r="8" fill="#102d3a"/><circle cx="35" cy="2" r="8" fill="#102d3a"/>
+<path d="M-42 9L-28 9 M-7 7L7 7 M28 9L42 9" stroke="#102d3a" stroke-width="3"/>
+<path d="M-24 79H24L18 87H-18Z"/>
+<circle cx="0" cy="83" r="10" fill="#102d3a" stroke="#d9b75f"/>
+<path d="M0 74V92 M-9 83H9 M-6 77L6 89 M6 77L-6 89" stroke="#d9b75f" stroke-width="1.5"/>
+</g><g transform="translate(560 535) scale(.8)">
 <circle r="139" fill="#0b1b27" stroke="#d9b75f" stroke-width="9"/>
 <circle r="125" fill="none" stroke="#6da7a1" stroke-width="2" stroke-dasharray="3 8" opacity=".8"/>
 <circle r="108" fill="#102d3a" stroke="#d9b75f" stroke-width="5"/>
