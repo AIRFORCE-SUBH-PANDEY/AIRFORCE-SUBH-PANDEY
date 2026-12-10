@@ -60,7 +60,7 @@ projects=[]
 for r in chosen:
  projects.append({"name":r["name"],"title":r["name"].replace("-"," ").replace("_"," ").replace(".py","").title(),"url":r["html_url"],"description":summary(md(r["name"]),r.get("description")),"language":r.get("language") or "MULTI","tech":[r.get("language") or "MULTI"],"role":"APPLICATION / SOFTWARE"})
 now=datetime.datetime.now(datetime.timezone.utc);since=now-datetime.timedelta(days=365)
-q="query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){followers{totalCount} contributionsCollection(from:$f,to:$t,includePrivateContributions:true){totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}}}}"
+q="query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){followers{totalCount} contributionsCollection(from:$f,to:$t){totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{contributionCount date}}}}}}"
 u=gql(q,{"l":U,"f":since.isoformat().replace("+00:00","Z"),"t":now.isoformat().replace("+00:00","Z")})["user"];cc=u["contributionsCollection"];weeks=cc["contributionCalendar"]["weeks"];days=[d for w in weeks for d in w["contributionDays"]];daily={d["date"]:d["contributionCount"] for d in days}
 streak=run=longest=0
 for d in days:run=run+1 if d["contributionCount"] else 0;longest=max(longest,run)
@@ -104,7 +104,7 @@ def flightlog(light=False):
  return start(1200,520,"04 GitHub flight log",light)+l(64,60,"04 / FLIGHT RECORD")+t(64,122,"GITHUB FLIGHT LOG",44,"ink",800)+b(64,160,500,290)+radar(315,302,112)+b(610,160,526,128)+l(650,205,"CODE & REPOSITORIES")+t(650,250,"OPEN THE HANGAR  ↗",19,"gold",700)+b(610,322,526,128)+l(650,366,"CONTRIBUTION RECORD")+t(650,411,"VIEW FLIGHT TELEMETRY  ↗",19,"gold",700)+l(64,488,"ALTITUDE / HEADING / POSITION — VISUAL INSTRUMENTATION")+'<g transform="translate(1080 480)"><circle r="25" fill="none" stroke="#E8C872" stroke-width="2"/><path d="M0 -19V19M-19 0H19" stroke="#9ADFFF"/><path d="M0 -17L7 7L0 3L-7 7Z" fill="#E8C872"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></path></g>'+"</svg>"
 def telemetry_svg(light=False):
  s=start(1200,740,"Live flight telemetry",light)+l(64,60,"05 / LIVE FLIGHT TELEMETRY")+t(64,120,"LIVE FLIGHT TELEMETRY",44,"ink",800)+t(1108,430,"LIVE API / UPDATED "+now.strftime("%d %b %Y · %H:%M UTC"),11,"muted",400,'text-anchor="end" class="mono muted"')+f'<circle cx="1090" cy="90" r="28" fill="none" stroke="#E8C872" stroke-width="4" stroke-dasharray="176" stroke-dashoffset="176"><animate attributeName="stroke-dashoffset" from="176" to="{176*(1-min(streak,365)/365):.1f}" dur="1.8s" fill="freeze"/></circle>'
- vals=[("CONTRIBUTIONS",tele["total_contributions"]),("CURRENT STREAK",streak),("LONGEST STREAK",longest),("COMMITS",tele["commits"]),("PULL REQUESTS",tele["pull_requests"]),("FOLLOWERS",tele["followers"])]
+ vals=[("PUBLIC CONTRIBUTIONS",tele["total_contributions"]),("CURRENT STREAK",streak),("LONGEST STREAK",longest),("COMMITS",tele["commits"]),("PULL REQUESTS",tele["pull_requests"]),("FOLLOWERS",tele["followers"])]
  for i,(name,val) in enumerate(vals):
   x=64+(i%3)*366;y=150+(i//3)*112;s+=b(x,y,338,92)+l(x+20,y+31,name)+t(x+20,y+73,f"{val:,}",30,"ink",800)
  s+=b(64,390,1072,250)+l(92,430,"CONTRIBUTION ACTIVITY / LAST 52 WEEKS")
