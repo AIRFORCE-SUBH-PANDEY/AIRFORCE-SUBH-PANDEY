@@ -1,19 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
-<title>Subh Pandey — Air Force themed profile banner</title>
-<defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#06182b"/><stop offset=".55" stop-color="#0c3555"/><stop offset="1" stop-color="#071421"/></linearGradient>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#80b8d7" stroke-opacity=".13"/></pattern>
- <linearGradient id="gold"><stop stop-color="#a57b32"/><stop offset=".5" stop-color="#f5d88c"/><stop offset="1" stop-color="#a57b32"/></linearGradient>
-</defs>
-<rect width="1200" height="420" fill="url(#sky)"/><rect width="1200" height="420" fill="url(#grid)"/>
-<path d="M0 310 Q220 250 430 300 T850 286 T1200 270 V420H0Z" fill="#0a2941" opacity=".7"/>
-<path d="M0 350H1200" stroke="#d6b56b" stroke-opacity=".45"/>
-<g fill="none" stroke="#8ab8d2" stroke-opacity=".32"><circle cx="1040" cy="110" r="95"/><circle cx="1040" cy="110" r="72"/><path d="M1040 0V220M930 110H1150"/></g>
-<path d="M875 115l165 -18 -52 25 52 25 -165 -18 -55 18 22 -25 -22 -25Z" fill="url(#gold)" opacity=".8"/>
-<text x="66" y="74" fill="#e4c982" font-family="monospace" font-size="17" letter-spacing="5">PERSONAL FLIGHT DECK / INDIA / ENGINEERING</text>
-<text x="66" y="190" fill="#f3f5f3" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="800" letter-spacing="2">SUBH PANDEY</text>
-<text x="72" y="245" fill="#a8d4e7" font-family="monospace" font-size="27" letter-spacing="2">COMPUTER SCIENCE · AI &amp; MACHINE LEARNING</text>
-<text x="72" y="300" fill="#e3e9e8" font-family="Arial,Helvetica,sans-serif" font-size="23">THINK LIKE AN ENGINEER. BUILD WITH PRECISION. AIM HIGH.</text>
-<text x="72" y="375" fill="#e4c982" font-family="monospace" font-size="15" letter-spacing="3">DISCIPLINE · PRECISION · PURPOSE</text>
-<text x="1135" y="390" text-anchor="end" fill="#9bb8c7" font-family="monospace" font-size="12" letter-spacing="2">INDEPENDENT STUDENT PROFILE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#061a2d"/><stop offset="1" stop-color="#0b3552"/></linearGradient><pattern id="g" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#83b9d5" stroke-opacity=".12"/></pattern></defs>
+<rect width="1200" height="420" fill="url(#bg)"/><rect width="1200" height="420" fill="url(#g)"/><path d="M0 330Q220 275 430 325T850 310T1200 290V420H0Z" fill="#061421" opacity=".72"/>
+<circle cx="1030" cy="115" r="105" fill="none" stroke="#b99b58" stroke-opacity=".35" stroke-width="2"/><circle cx="1030" cy="115" r="82" fill="none" stroke="#7fb3cf" stroke-opacity=".25"/><path d="M930 118l100 -13 100 13 -100 13Z" fill="#d6b66e" opacity=".75"/>
+<text x="65" y="76" fill="#d6b66e" font-family="monospace" font-size="17" letter-spacing="5">PERSONAL FLIGHT DECK / INDIA / ENGINEERING</text><text x="65" y="190" fill="#f3f6f6" font-family="Arial,sans-serif" font-size="82" font-weight="bold">SUBH PANDEY</text><text x="70" y="247" fill="#a9d1e4" font-family="monospace" font-size="26" letter-spacing="2">COMPUTER SCIENCE / AI &amp; MACHINE LEARNING</text><text x="70" y="302" fill="#e4ecee" font-family="Arial,sans-serif" font-size="22">THINK LIKE AN ENGINEER. BUILD WITH PRECISION. AIM HIGH.</text><text x="70" y="376" fill="#d6b66e" font-family="monospace" font-size="15" letter-spacing="3">DISCIPLINE / PRECISION / PURPOSE</text><text x="1130" y="392" text-anchor="end" fill="#a5c0ce" font-family="monospace" font-size="12" letter-spacing="2">INDEPENDENT STUDENT PROFILE</text></svg>
