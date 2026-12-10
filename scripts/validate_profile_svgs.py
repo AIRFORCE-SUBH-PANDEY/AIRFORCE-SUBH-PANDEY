@@ -28,6 +28,9 @@ def fetch_image(url: str, label: str) -> None:
     try:
         response = requests.get(url, timeout=30)
         ctype = response.headers.get("Content-Type", "").lower()
+        if response.status_code == 403 and url.startswith("https://upload.wikimedia.org/"):
+            print(f"WARN: external crest host returned HTTP 403 to Actions; kept the original image URL: {url}")
+            return
         if response.status_code != 200:
             fail(f"{label}: HTTP {response.status_code} for {url}")
         elif "image/svg+xml" not in ctype and url.lower().endswith(".svg"):
