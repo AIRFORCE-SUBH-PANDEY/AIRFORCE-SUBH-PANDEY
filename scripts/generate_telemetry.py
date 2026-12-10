@@ -86,7 +86,7 @@ def arsenal(light=False):
   x,y,w=pos[gi];s+=b(x,y,w,240)+l(x+24,y+38,name);cols=3 if len(items)>4 else 2
   for i,item in enumerate(items):
    xx=x+22+(i%cols)*((w-54)/cols);yy=y+70+(i//cols)*75;delay=(gi*5+i)*.1
-   s+=f'<g class="enter" style="animation-delay:{delay:.2f}s">{b(xx,yy,(w-70)/cols,58)}<circle cx="{xx+18}" cy="{yy+29}" r="4" fill="#78E3B0" class="pulse"/>'+t(xx+32,yy+36,item,15,"ink",700)+"</g>"
+   s+=f'<g class="enter" style="animation-delay:{delay:.2f}s">{b(xx,yy,(w-70)/cols,58)}<circle cx="{xx+18}" cy="{yy+29}" r="4" fill="#78E3B0" class="pulse"/>'+t(xx+32,yy+36,item,15,"ink",700)+f'<circle cx="{xx+(w-70)/cols-14}" cy="{yy+29}" r="8" fill="none" stroke="#E8C872" stroke-width="2" stroke-dasharray="50" stroke-dashoffset="50"><animate attributeName="stroke-dashoffset" from="50" to="8" dur=".9s" begin="{delay:.2f}s" fill="freeze"/></circle></g>'
   s+=f'<circle cx="{x+w-28}" cy="{y+28}" r="5" fill="#78E3B0" class="pulse"/>'
  return s+l(64,730,"KNOWN STACK ONLY / NO INFERRED PROFICIENCY SCORES")+"</svg>"
 def project_svg(pr,i,light=False):
@@ -103,7 +103,7 @@ def project_svg(pr,i,light=False):
 def flightlog(light=False):
  return start(1200,520,"04 GitHub flight log",light)+l(64,60,"04 / FLIGHT RECORD")+t(64,122,"GITHUB FLIGHT LOG",44,"ink",800)+b(64,160,500,290)+radar(315,302,112)+b(610,160,526,128)+l(650,205,"CODE & REPOSITORIES")+t(650,250,"OPEN THE HANGAR  ↗",19,"gold",700)+b(610,322,526,128)+l(650,366,"CONTRIBUTION RECORD")+t(650,411,"VIEW FLIGHT TELEMETRY  ↗",19,"gold",700)+l(64,488,"ALTITUDE / HEADING / POSITION — VISUAL INSTRUMENTATION")+"</svg>"
 def telemetry_svg(light=False):
- s=start(1200,740,"Live flight telemetry",light)+l(64,60,"05 / LIVE FLIGHT TELEMETRY")+t(64,120,"LIVE FLIGHT TELEMETRY",44,"ink",800)
+ s=start(1200,740,"Live flight telemetry",light)+l(64,60,"05 / LIVE FLIGHT TELEMETRY")+t(64,120,"LIVE FLIGHT TELEMETRY",44,"ink",800)+f'<circle cx="1090" cy="90" r="28" fill="none" stroke="#E8C872" stroke-width="4" stroke-dasharray="176" stroke-dashoffset="176"><animate attributeName="stroke-dashoffset" from="176" to="{176*(1-min(streak,365)/365):.1f}" dur="1.8s" fill="freeze"/></circle>'
  vals=[("CONTRIBUTIONS",tele["total_contributions"]),("CURRENT STREAK",streak),("LONGEST STREAK",longest),("COMMITS",tele["commits"]),("PULL REQUESTS",tele["pull_requests"]),("FOLLOWERS",tele["followers"])]
  for i,(name,val) in enumerate(vals):
   x=64+(i%3)*366;y=150+(i//3)*112;s+=b(x,y,338,92)+l(x+20,y+31,name)+t(x+20,y+73,f"{val:,}",30,"ink",800)
