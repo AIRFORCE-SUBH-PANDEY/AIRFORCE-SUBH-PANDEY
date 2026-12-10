@@ -1,3 +1,4 @@
+<!-- Asset validation refresh -->
 <a id="top"></a>
 
 <div align="center">
