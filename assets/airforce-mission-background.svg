@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#07111C"/><stop offset=".55" stop-color="#102638"/><stop offset="1" stop-color="#09141C"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#83B9C9" stroke-opacity=".13"/></pattern><radialGradient id="r"><stop stop-color="#3D8AA7" stop-opacity=".35"/><stop offset="1" stop-color="#3D8AA7" stop-opacity="0"/></radialGradient></defs>
+<rect width="1400" height="420" fill="url(#b)"/><rect width="1400" height="420" fill="url(#g)"/><circle cx="1090" cy="205" r="260" fill="url(#r)"/>
+<g fill="none" stroke="#79B6C8" stroke-opacity=".45"><circle cx="1090" cy="205" r="165"/><circle cx="1090" cy="205" r="120"/><circle cx="1090" cy="205" r="75"/><path d="M1090 20V390M905 205H1275M960 75L1220 335M1220 75L960 335" stroke-dasharray="3 8"/></g>
+<path d="M1090 205L1208 96" stroke="#B6D77C" stroke-width="3"/><circle cx="1090" cy="205" r="5" fill="#D6B66C"/>
+<g transform="translate(760 110) rotate(-18)" fill="#B7CDD3" opacity=".9"><path d="M0 90L105 70L235 0L252 0L218 75L365 100L365 116L218 108L170 210L145 210L137 108L0 122L-58 150L-70 142L-28 96L-70 55L-58 48Z"/></g>
+<text x="72" y="105" fill="#D9E8EA" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">01 / MISSION BRIEF</text><text x="72" y="175" fill="#F1F0E8" font-family="Arial,sans-serif" font-size="54" font-weight="700">A MINDSET BUILT ON PRECISION</text><text x="75" y="225" fill="#A9C9D1" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">LEARN • ENGINEER • TEST • IMPROVE</text>
+<text x="75" y="345" fill="#D4B66F" font-family="monospace" font-size="15" letter-spacing="4">INDIAN AIR FORCE INSPIRED / PERSONAL PROFILE</text>
+</svg>
