@@ -1,0 +1,37 @@
+name: Refresh flight telemetry and profile artwork
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_telemetry.py"
+      - ".github/workflows/telemetry.yml"
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flight-telemetry
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate SVG cards and telemetry JSON
+        env:
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_telemetry.py
+      - name: Commit only generated changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg assets/light/*.svg docs/telemetry.json
+          git diff --cached --quiet || (git commit -m "Refresh flight telemetry and profile cards" && git push)
