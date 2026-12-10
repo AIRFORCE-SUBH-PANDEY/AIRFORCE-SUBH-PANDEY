@@ -2,14 +2,14 @@
 
 <p align="center"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/IAF_Crest.svg" width="250" alt="Indian Air Force crest"/></p>
 
-<img src="./assets/airforce-01-identity.svg?v=animated-airforce-20261210" width="100%" alt="Blue Air Force-inspired profile banner"/>
+<img src="./assets/airforce-01-identity.svg?v=bright-interactive-airforce-20261210" width="100%" alt="Blue Air Force-inspired profile banner"/>
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-02-mission.svg?v=animated-airforce-20261210" width="100%" alt="Mission briefing section with personal introduction and aviation-inspired values."/>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-02-mission.svg?v=bright-interactive-airforce-20261210" width="100%" alt="Mission briefing section with personal introduction and aviation-inspired values."/>
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-03-systems.svg?v=animated-airforce-20261210" width="100%" alt="Technical systems and skills section."/>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-03-systems.svg?v=bright-interactive-airforce-20261210" width="100%" alt="Technical systems and skills section."/>
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-04-hangar.svg?v=animated-airforce-20261210" width="100%" alt="Project hangar with all eight project descriptions and repository links."/>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-04-hangar.svg?v=bright-interactive-airforce-20261210" width="100%" alt="Project hangar with all eight project descriptions and repository links."/>
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-05-flightlog.svg?v=animated-airforce-20261210" width="100%" alt="GitHub flight log and closing transmission."/>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/airforce-05-flightlog.svg?v=bright-interactive-airforce-20261210" width="100%" alt="GitHub flight log and closing transmission."/>
 
 </div>
