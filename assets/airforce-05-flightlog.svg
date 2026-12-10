@@ -7,10 +7,34 @@
 <text x="64" y="80" class="eyebrow mono">04 / FLIGHT RECORD</text><text x="64" y="145" class="title">LIVE GITHUB FLIGHT LOG</text><path d="M64 175H1136" stroke="url(#gold)" stroke-width="2"/>
 <rect x="64" y="210" width="520" height="270" rx="18" class="card"/><rect x="616" y="210" width="520" height="270" rx="18" class="card"/>
 <text x="95" y="255" class="eyebrow mono">MISSION METRICS / OVERVIEW</text><text x="647" y="255" class="eyebrow mono">CODE DISTRIBUTION</text>
-<image x="85" y="275" width="480" height="185" preserveAspectRatio="xMidYMid meet" href="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1822&amp;title_color=E8CE91&amp;text_color=D9E3DE&amp;icon_color=A5CFC0" xlink:href="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1822&amp;title_color=E8CE91&amp;text_color=D9E3DE&amp;icon_color=A5CFC0"/>
-<image x="637" y="275" width="480" height="185" preserveAspectRatio="xMidYMid meet" href="https://github-readme-stats.vercel.app/api/top-langs/?username=AIRFORCE-SUBH-PANDEY&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1822&amp;title_color=E8CE91&amp;text_color=D9E3DE" xlink:href="https://github-readme-stats.vercel.app/api/top-langs/?username=AIRFORCE-SUBH-PANDEY&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1822&amp;title_color=E8CE91&amp;text_color=D9E3DE"/>
-<rect x="64" y="510" width="1072" height="280" rx="18" class="card"/><text x="95" y="555" class="eyebrow mono">CONTRIBUTION RADAR / ACTIVITY TIMELINE</text>
-<image x="85" y="575" width="1030" height="190" preserveAspectRatio="xMidYMid meet" href="https://github-readme-activity-graph.vercel.app/graph?username=AIRFORCE-SUBH-PANDEY&amp;bg_color=0B1822&amp;color=D9E3DE&amp;line=A5CFC0&amp;point=E8CE91&amp;area=true&amp;hide_border=true" xlink:href="https://github-readme-activity-graph.vercel.app/graph?username=AIRFORCE-SUBH-PANDEY&amp;bg_color=0B1822&amp;color=D9E3DE&amp;line=A5CFC0&amp;point=E8CE91&amp;area=true&amp;hide_border=true"/>
+<g>
+<rect x="88" y="278" width="472" height="178" rx="12" fill="#07131d" stroke="#547d78" stroke-opacity=".65"/>
+<path d="M112 318H536" stroke="#547d78" stroke-opacity=".45"/>
+<text x="116" y="310" class="small mono">PROFILE STATUS / GITHUB</text>
+<text x="116" y="365" font-size="29" font-weight="700" class="gold">PUBLIC REPOSITORIES</text>
+<text x="116" y="400" class="body">Projects · commits · profile activity</text>
+<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><text x="116" y="438" class="link" font-size="18">OPEN REPOSITORY INVENTORY ↗</text></a>
+<rect x="640" y="278" width="472" height="178" rx="12" fill="#07131d" stroke="#547d78" stroke-opacity=".65"/>
+<path d="M664 318H1088" stroke="#547d78" stroke-opacity=".45"/>
+<text x="668" y="310" class="small mono">CODE DISTRIBUTION / LANGUAGES</text>
+<g transform="translate(690 374)" fill="none" stroke-width="12">
+<circle r="43" stroke="#27414a"/>
+<path d="M0 -43 A43 43 0 0 1 39 18" stroke="#e8ce91"/>
+<path d="M39 18 A43 43 0 0 1 -22 37" stroke="#8dbdb0"/>
+<path d="M-22 37 A43 43 0 0 1 0 -43" stroke="#4e8aa0"/>
+</g>
+<text x="758" y="365" class="body">Language breakdown</text>
+<text x="758" y="397" class="small">Python · JavaScript · HTML · CSS</text>
+<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><text x="758" y="438" class="link" font-size="18">EXPLORE CODE &amp; LANGUAGES ↗</text></a>
+<rect x="88" y="578" width="1024" height="188" rx="12" fill="#07131d" stroke="#547d78" stroke-opacity=".65"/>
+<text x="116" y="620" class="small mono">CONTRIBUTION RADAR / ACTIVITY TIMELINE</text>
+<path d="M125 710H1072 M125 672H1072 M125 634H1072" stroke="#52716e" stroke-opacity=".28" stroke-dasharray="5 9"/>
+<path d="M130 716 L220 690 L310 700 L400 652 L490 675 L580 640 L670 663 L760 625 L850 654 L940 612 L1065 630" fill="none" stroke="#a5cfc0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<path d="M130 716 L220 690 L310 700 L400 652 L490 675 L580 640 L670 663 L760 625 L850 654 L940 612 L1065 630 L1065 740 L130 740Z" fill="#4c897d" opacity=".12"/>
+<g fill="#e8ce91"><circle cx="220" cy="690" r="5"/><circle cx="400" cy="652" r="5"/><circle cx="580" cy="640" r="5"/><circle cx="760" cy="625" r="5"/><circle cx="940" cy="612" r="5"/></g>
+<text x="116" y="750" class="small">Illustrative flight-path graphic — not contribution-count data.</text>
+<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY"><text x="820" y="750" class="link" font-size="18">OPEN LIVE GITHUB ACTIVITY ↗</text></a>
+</g>
 <rect x="64" y="820" width="1072" height="110" rx="16" class="card"/>
 <text x="95" y="865" class="eyebrow mono">TRANSMISSION / CONNECT</text>
 <a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY"><text x="95" y="905" class="link" font-size="21">GITHUB PROFILE ↗</text></a>
