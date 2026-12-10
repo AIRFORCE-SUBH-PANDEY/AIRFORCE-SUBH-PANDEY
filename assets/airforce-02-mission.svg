@@ -1,25 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="550" viewBox="0 0 1200 550" role="img"><title>Subh Pandey — Air Force-inspired profile section</title><defs>
-<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#06101b"/><stop offset=".55" stop-color="#142832"/><stop offset="1" stop-color="#050b12"/></linearGradient>
+<linearGradient id="bg" x2="0" y2="1"><stop offset="0" stop-color="#a94f18"/><stop offset=".55" stop-color="#e18a32"/><stop offset="1" stop-color="#f6c46b"/></linearGradient>
 <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1b3440"/><stop offset="1" stop-color="#09151e"/></linearGradient>
 <linearGradient id="gold"><stop stop-color="#8d7041"/><stop offset=".5" stop-color="#f0d99e"/><stop offset="1" stop-color="#8d7041"/></linearGradient>
-<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bc8ba" stroke-opacity=".12"/></pattern>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#d8f4ff" stroke-opacity=".20"/></pattern>
 <g id="crown" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"><path d="M-72 8L-58-25-28-5 0-47 28-5 58-25 72 8 60 34H-60Z"/><path d="M-60 18H60M-48 34H48"/><circle cx="-58" cy="-25" r="4" fill="#e8d39b"/><circle cx="0" cy="-47" r="4" fill="#e8d39b"/><circle cx="58" cy="-25" r="4" fill="#e8d39b"/></g>
 <g id="wings" fill="#a8c8bf" opacity=".75"><path d="M0 0C-55-36-120-44-185-28-122-12-75 2-22 14H0Z"/><path d="M0 0C55-36 120-44 185-28 122-12 75 2 22 14H0Z"/></g>
 <style>
+a.hotspot rect{fill:#f5d98a;stroke:#fff2c6;stroke-width:2;transition:fill .2s,stroke-width .2s}a.hotspot text{fill:#102b4b;font-size:17px;font-weight:bold;letter-spacing:1px}a.hotspot:hover rect{fill:#fff4c7;stroke-width:4}a.hotspot:hover text{fill:#061a2d}
+
 text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
-</style></defs><rect width="1200" height="550" fill="url(#bg)"/><rect width="1200" height="550" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
-<!-- airforce-live-atmosphere-v1 -->
-<g>
-<circle cx="1000" cy="150" r="115" fill="#e9a64c" opacity=".10"><animate attributeName="r" values="95;125;95" dur="10s" repeatCount="indefinite"/></circle>
-<circle cx="1000" cy="150" r="76" fill="none" stroke="#f0bd69" stroke-opacity=".35" stroke-width="2"/>
-<path d="M1000 36V264 M886 150H1114" stroke="#f0bd69" stroke-opacity=".25"/>
-<path d="M1000 150 L1000 38 A112 112 0 0 1 1088 80Z" fill="#f0b65e" opacity=".12"><animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="16s" repeatCount="indefinite"/></path>
-<path d="M0 190 Q160 125 330 175 T650 170 T1200 135" fill="none" stroke="#7ab8d3" stroke-width="34" stroke-opacity=".08"><animate attributeName="stroke-dashoffset" from="0" to="-300" dur="28s" repeatCount="indefinite"/></path>
-<path d="M0 205 Q160 140 330 190 T650 185 T1200 150" fill="none" stroke="#b7d9e8" stroke-width="2" stroke-opacity=".2" stroke-dasharray="16 24"><animate attributeName="stroke-dashoffset" from="0" to="240" dur="30s" repeatCount="indefinite"/></path>
-</g>
+</style></defs><rect width="1200" height="550" fill="url(#bg)"/><rect width="1200" height="550" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#7edfff" opacity=".18"/>
+<!-- airforce-live-atmosphere-v2 -->
+<g pointer-events="none"><circle cx="1010" cy="140" r="150" fill="#ffe9a7" opacity=".27"><animate attributeName="r" values="130;165;130" dur="11s" repeatCount="indefinite"/></circle><path d="M0 205Q200 120 390 185T780 160T1200 125" fill="none" stroke="#fff1c9" stroke-width="48" stroke-opacity=".16"/><path d="M0 245Q210 165 430 220T850 195T1200 160" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".38" stroke-dasharray="18 25"><animate attributeName="stroke-dashoffset" from="0" to="-260" dur="25s" repeatCount="indefinite"/></path><g fill="#fff4dc" opacity=".7"><path d="M120 100q34-25 68 0q30-22 58 0H120Z"><animateTransform attributeName="transform" type="translate" values="-60 0;120 0;-60 0" dur="38s" repeatCount="indefinite"/></path><path d="M720 190q34-25 68 0q30-22 58 0H720Z"><animateTransform attributeName="transform" type="translate" values="70 0;-120 0;70 0" dur="33s" repeatCount="indefinite"/></path></g></g>
+
 <text x="64" y="75" class="eyebrow mono">01 / MISSION BRIEFING</text><text x="64" y="137" class="title">DISCIPLINE. PRECISION. PURPOSE.</text><path d="M64 163H1136" stroke="url(#gold)" stroke-width="2"/>
 <rect x="64" y="220" width="1072" height="240" rx="18" class="card"/>
 <text x="100" y="285" class="body">I build software that turns ideas into useful, interactive systems.</text>
 <text x="100" y="330" class="body">My interests include mathematics, browser applications, games,</text><text x="100" y="370" class="body">practical tools, and applied AI/ML.</text>
 <text x="100" y="425" class="body">The Indian Air Force inspires my engineering mindset: preparation, precision,</text><text x="100" y="460" class="body">adaptability, teamwork, and responsibility behind every system.</text>
-<text x="64" y="510" class="gold mono" font-size="17">PLAN WITH CLARITY · EXECUTE WITH PRECISION · LEARN FROM EVERY SORTIE</text></svg>
+<text x="64" y="510" class="gold mono" font-size="17">PLAN WITH CLARITY · EXECUTE WITH PRECISION · LEARN FROM EVERY SORTIE</text><a class="hotspot" href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><rect x="890" y="465" width="245" height="48" rx="24"/><text x="1012" y="495" text-anchor="middle">EXPLORE HANGAR ↗</text></a></svg>
