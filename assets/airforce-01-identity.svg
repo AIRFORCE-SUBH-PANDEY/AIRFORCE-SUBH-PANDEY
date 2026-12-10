@@ -1,38 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="660" viewBox="0 0 1200 660" role="img">
-<title>Subh Pandey — Air Force inspired aviation portfolio cover</title>
-<defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#061a36"/><stop offset=".48" stop-color="#075b91"/><stop offset="1" stop-color="#20a7c6"/></linearGradient>
- <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff0bb" stop-opacity=".9"/><stop offset="1" stop-color="#ffb45d" stop-opacity="0"/></linearGradient>
- <linearGradient id="metal"><stop stop-color="#f9e7b0"/><stop offset=".5" stop-color="#d3a94f"/><stop offset="1" stop-color="#fff1c2"/></linearGradient>
- <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#102c49" stop-opacity=".96"/><stop offset="1" stop-color="#071728" stop-opacity=".84"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b9e9ff" stroke-opacity=".13"/></pattern>
-</defs>
-<rect width="1200" height="660" fill="url(#sky)"/>
-<circle cx="920" cy="190" r="155" fill="#ffc979" opacity=".25" filter="url(#glow)"/><circle cx="920" cy="190" r="105" fill="url(#sun)" opacity=".72"/>
-<path d="M0 360Q180 270 360 350T720 325T1200 270V660H0Z" fill="#092744" opacity=".52"/>
-<path d="M0 430Q210 340 420 405T820 375T1200 330V660H0Z" fill="#061a30" opacity=".55"/>
-<rect width="1200" height="660" fill="url(#grid)"/>
-<g fill="#d7f3ff" opacity=".7"><circle cx="90" cy="100" r="2"/><circle cx="240" cy="160" r="2"/><circle cx="470" cy="82" r="2"/><circle cx="690" cy="130" r="2"/><circle cx="1080" cy="70" r="2"/></g>
-<g fill="#eaf8ff" opacity=".55"><path d="M105 240q35-27 70 0q30-20 58 0H105Z"><animateTransform attributeName="transform" type="translate" values="-80 0;120 0;-80 0" dur="38s" repeatCount="indefinite"/></path><path d="M640 285q42-32 84 0q35-24 70 0H640Z"><animateTransform attributeName="transform" type="translate" values="90 0;-130 0;90 0" dur="44s" repeatCount="indefinite"/></path></g>
-<path d="M620 255Q820 95 1115 145" fill="none" stroke="#d8f5ff" stroke-width="3" stroke-dasharray="9 14" opacity=".8"><animate attributeName="stroke-dashoffset" from="0" to="-230" dur="9s" repeatCount="indefinite"/></path>
-<g transform="translate(825 165)" fill="#eaf8ff"><path d="M0 0L118 -13 59 -2 118 11 0 3 -38 21 -22 0 -38 -21Z"><animateTransform attributeName="transform" type="translate" values="0 0;190 28;0 0" dur="20s" repeatCount="indefinite"/></path></g>
-<!-- stylised aircraft silhouette -->
-<g transform="translate(850 410) scale(1.15)" fill="#071b31" opacity=".88">
- <path d="M0 0L210 -20 330 0 210 18 55 10 0 0Z"/>
- <path d="M110 -5L-35 -105 35 -85 180 -8 180 8 35 85 -35 105 110 5Z"/>
- <path d="M245 -9L300 -55 320 -50 290 -5 290 5 320 50 300 55 245 9Z"/>
-</g>
-<path d="M0 510H1200" stroke="#f2cf83" stroke-opacity=".55" stroke-width="2"/>
-<text x="64" y="66" fill="#f3d78f" font-family="monospace" font-size="15" letter-spacing="5">AIRFORCE-SUBH-PANDEY  /  PERSONAL FLIGHT DOSSIER</text>
-<text x="64" y="205" fill="#f7fbff" font-family="Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="1">SUBH PANDEY</text>
-<text x="70" y="258" fill="#bcecff" font-family="monospace" font-size="24" letter-spacing="3">COMPUTER SCIENCE  /  AI &amp; MACHINE LEARNING</text>
-<text x="70" y="310" fill="#f4e5c1" font-family="Arial,sans-serif" font-size="21" letter-spacing="1">THINK CLEAR. BUILD PRECISELY. AIM HIGH.</text>
-<rect x="64" y="390" width="580" height="88" rx="12" fill="url(#glass)" stroke="#8bd9f4" stroke-opacity=".55"/>
-<text x="90" y="425" fill="#f2d58c" font-family="monospace" font-size="14" letter-spacing="3">FLIGHT PROFILE</text>
-<text x="90" y="456" fill="#e8f6ff" font-family="Arial,sans-serif" font-size="19">Independent student developer · India</text>
-<text x="64" y="565" fill="#d4eefa" font-family="monospace" font-size="15" letter-spacing="3">DISCIPLINE  /  PRECISION  /  PURPOSE</text>
-<text x="64" y="610" fill="#b9d8e9" font-family="monospace" font-size="12" letter-spacing="2">AVIATION INSPIRED — NOT AN OFFICIAL INDIAN AIR FORCE ACCOUNT</text>
-<a xlink:href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><rect x="875" y="555" width="260" height="58" rx="29" fill="#f0d28a" stroke="#fff1c7" stroke-width="2"/><text x="1005" y="591" text-anchor="middle" fill="#102d48" font-family="Arial,sans-serif" font-size="17" font-weight="bold">ENTER THE HANGAR ↗</text></a>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc"><title id="title">Personal Flight Dossier</title><desc id="desc">Aviation-inspired independent student engineering profile</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop offset="0" stop-color="#00308f"/><stop offset="0.5" stop-color="#176bb0"/><stop offset="1" stop-color="#f0a56c"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#b9e9ff" stroke-opacity=".13"/></pattern><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#05284a" stop-opacity=".92"/><stop offset="1" stop-color="#03172c" stop-opacity=".88"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#f1f8ff}.micro{font:12px monospace;letter-spacing:4px;fill:#f4d68a}.small{font-size:17px;fill:#c6e1f2}.head{font-size:36px;font-weight:800;letter-spacing:1px}.card{fill:url(#glass);stroke:#9bdfff;stroke-opacity:.56;stroke-width:1.5}.gold{fill:#f4d68a}.line{stroke:#a4e4ff;stroke-opacity:.45;fill:none}.pulse{animation:pulse 3s ease-in-out infinite;transform-origin:center}.sweep{transform-origin:center;animation:spin 8s linear infinite}.drift{animation:drift 14s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{50%{transform:translateX(18px)}}</style><rect width="1200" height="620" fill="url(#bg)"/><rect width="1200" height="620" fill="url(#grid)"/><path d="M0 530Q280 430 570 530T1200 470V620H0Z" fill="#061a34" opacity=".42"/>
+<circle cx="990" cy="155" r="105" fill="#f4d68a" opacity=".2"/><path d="M0 385Q260 285 500 380T960 350T1200 330V620H0Z" fill="#075080" opacity=".7"/><path d="M0 475Q240 385 500 480T1000 440T1200 430V620H0Z" fill="#05294d" opacity=".85"/><path d="M600 150Q760 55 900 105T1110 95" fill="none" stroke="#f4d68a" stroke-width="2" stroke-dasharray="8 12"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="8s" repeatCount="indefinite"/></path><g transform="translate(850 190)" fill="#eff9ff" stroke="#9be4ff" stroke-width="2" filter="url(#glow)"><path d="M0 0L72 -11 184 -6 258 0 184 7 72 13 0 4 -50 55 -70 55 -40 2 -135 18 -150 7 -58 -2 -135 -17 -150 -7 -40 -1 -70 -55 -50 -55Z"/></g>
+<text x="70" y="65" class="micro">PERSONAL FLIGHT DOSSIER / INDIA / ENGINEERING</text><text x="70" y="160" font-size="56" font-weight="800">PERSONAL FLIGHT DOSSIER</text><text x="74" y="210" class="small" letter-spacing="4">COMPUTER SCIENCE / AI &amp; MACHINE LEARNING</text><text x="74" y="255" font-size="20" fill="#f4d68a">THINK CLEAR. BUILD PRECISELY. AIM HIGH.</text>
+<rect x="70" y="315" width="520" height="110" rx="18" class="card"/><text x="100" y="355" class="micro">FLIGHT PROFILE</text><text x="100" y="392" font-size="21">Independent student developer · India</text>
+<text x="70" y="555" class="micro">DISCIPLINE / PRECISION / PURPOSE</text><a href="#mission"><rect x="850" y="520" width="280" height="62" rx="31" fill="#f4d68a"/><text x="990" y="559" text-anchor="middle" font-size="18" font-weight="800" fill="#082542">ENTER THE HANGAR ↗</text></a></svg>
