@@ -1,4 +1,4 @@
-<!-- Asset validation refresh: final SVG build -->
+<!-- Asset validation refresh: aircraft formation build -->
 <a id="top"></a>
 
 <p align="center">
