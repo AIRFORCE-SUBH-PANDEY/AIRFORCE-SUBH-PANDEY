@@ -89,7 +89,7 @@ def arsenal(light=False):
  groups=[("LANGUAGES",["Python","C","SQL","HTML5","JavaScript"]),("SECURITY",["OpenSSL","Keycloak","Let's Encrypt","nginx"]),("TOOLS",["Git","Docker","pytest","Linux","Bash","FastAPI","GitHub"]),("AI / ML",["LangGraph","Ollama"])]
  pos=[(64,170,520),(616,170,520),(64,445,520),(616,445,520)]
  for gi,(name,items) in enumerate(groups):
-   x,y,w=pos[gi];s+=b(x,y,w,240)+l(x+24,y+38,name);cols=4 if gi==2 else (3 if len(items)>4 else 2)
+  x,y,w=pos[gi];s+=b(x,y,w,240)+l(x+24,y+38,name);cols=4 if gi==2 else (3 if len(items)>4 else 2)
   for i,item in enumerate(items):
    xx=x+22+(i%cols)*((w-54)/cols);yy=y+70+(i//cols)*75;delay=(gi*5+i)*.1
    s+=f'<g class="enter" style="animation-delay:{delay:.2f}s">{b(xx,yy,(w-70)/cols,58)}<g transform="translate({xx+18} {yy+29}) rotate(90) scale(.9)" fill="#78E3B0"><path d="M0 -11 C-2 -8 -2 -3 -2 2 L-8 6 L-8 8 L-2 6 L0 11 L2 6 L8 8 L8 6 L2 2 C2 -3 2 -8 0 -11Z"/></g>'+t(xx+32,yy+36,item,15,"ink",700)+f'<circle cx="{xx+(w-70)/cols-14}" cy="{yy+29}" r="8" fill="none" stroke="#E8C872" stroke-width="2" stroke-dasharray="50" stroke-dashoffset="50"><animate attributeName="stroke-dashoffset" from="50" to="8" dur=".9s" begin="{delay:.2f}s" fill="freeze"/></circle></g>'
