@@ -1,56 +1,54 @@
-<!-- Profile README: GitHub supports Markdown, HTML details, links and animated images; not arbitrary JavaScript. -->
+<!-- AIR FORCE-INSPIRED PROFILE THEME | Only this README.md is being changed. -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-profile-banner.svg" width="100%" alt="Animated cosmic developer profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061426,35:0B2945,70:174766,100:527A91&height=245&section=header&text=AIRFORCE-SUBH-PANDEY&fontSize=39&fontColor=F1F7FC&fontAlignY=36&desc=FLIGHT%20DECK%20%7C%20CODE%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=14&descAlignY=57&animation=twinkling" width="100%" alt="Air Force-inspired navy and steel-blue profile banner"/>
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=CSE+%7C+AI+%26+ML+Student;Web+Developer+%7C+Problem+Solver;Exploring+Math%2C+Code+%26+Creative+Tech;Always+building.+Always+learning." alt="Animated introduction"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=800&color=9DD9F2&center=true&vCenter=true&width=760&lines=CSE+%7C+AI+%26+ML+STUDENT;BUILDING+TOOLS%2C+GAMES+%26+WEB+EXPERIENCES;THINK+PRECISELY.+BUILD+FEARLESSLY.;ALWAYS+LEARNING.+ALWAYS+IMPROVING." alt="Animated profile introduction"/>
 
 <p>
-  <a href="#about"><img src="https://img.shields.io/badge/01-About-111C3D?style=for-the-badge&logo=github&logoColor=00D4FF" alt="About"/></a>
-  <a href="#toolkit"><img src="https://img.shields.io/badge/02-Toolkit-111C3D?style=for-the-badge&logo=visualstudiocode&logoColor=00D4FF" alt="Toolkit"/></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/03-Projects-111C3D?style=for-the-badge&logo=rocket&logoColor=00D4FF" alt="Projects"/></a>
-  <a href="#activity"><img src="https://img.shields.io/badge/04-Activity-111C3D?style=for-the-badge&logo=github&logoColor=00D4FF" alt="Activity"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/05-Connect-111C3D?style=for-the-badge&logo=maildotru&logoColor=00D4FF" alt="Connect"/></a>
+  <img src="https://img.shields.io/badge/FLIGHT%20DECK-ONLINE-0B2945?style=for-the-badge&labelColor=061426&color=78C7E8" alt="Flight deck online"/>
+  <img src="https://img.shields.io/badge/FOCUS-ENGINEERING-163D5A?style=for-the-badge&labelColor=061426&color=9DB8CA" alt="Engineering focus"/>
+  <img src="https://img.shields.io/badge/MODE-BUILD%20%26%20LEARN-234F6B?style=for-the-badge&labelColor=061426&color=78C7E8" alt="Build and learn"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-universe-field.svg" width="100%" alt="Animated galaxy, solar system, multiverse and aircraft flight path"/>
+<p>
+  <a href="#about"><img src="https://img.shields.io/badge/01-PROFILE-102D49?style=for-the-badge&logo=github&logoColor=9DD9F2" alt="Profile"/></a>
+  <a href="#toolkit"><img src="https://img.shields.io/badge/02-TOOLKIT-102D49?style=for-the-badge&logo=visualstudiocode&logoColor=9DD9F2" alt="Toolkit"/></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/03-MISSION%20PROJECTS-102D49?style=for-the-badge&logo=rocket&logoColor=9DD9F2" alt="Projects"/></a>
+  <a href="#activity"><img src="https://img.shields.io/badge/04-ACTIVITY%20LOG-102D49?style=for-the-badge&logo=github&logoColor=9DD9F2" alt="Activity"/></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/05-CONTACT-102D49?style=for-the-badge&logo=maildotru&logoColor=9DD9F2" alt="Contact"/></a>
+</p>
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Explore repositories"/></a>
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/aviation-mark.svg" width="62" alt="Aviation-inspired insignia"/>
+
+<sub>DISCIPLINE &nbsp;•&nbsp; PRECISION &nbsp;•&nbsp; COURAGE TO EXPERIMENT &nbsp;•&nbsp; CONTINUOUS IMPROVEMENT</sub>
 
 </div>
 
 ---
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/aviation-mark.svg" width="54" alt="Minimal aviation-inspired mark"/>
-
-<sub>DISCIPLINE · PRECISION · CURIOSITY</sub>
-
-</div>
-
-## <a id="about"></a>⚡ About
+## ✈️ 01 / PROFILE BRIEF
 
 I'm a Computer Science student focused on **AI & Machine Learning**, interested in building useful, interactive software that brings ideas to life.
 
-- 🧩 I enjoy turning complex problems into practical tools.
+> **Personal design philosophy:** think clearly, work precisely, test thoroughly, and keep improving. The visual language of this profile is inspired by aviation and Air Force design.
+
+- 🧩 Turning complex problems into practical tools.
 - 🧮 Building browser-based mathematics and productivity applications.
 - 🎮 Experimenting with games, interfaces, and interactive experiences.
-- 🌱 Currently learning, building, testing, and improving one project at a time.
-- ✈️ A small influence: the Air Force values of discipline, precision, and commitment.
+- 🧠 Exploring programming, problem solving, and applied AI/ML.
+- ✈️ Inspired by the discipline, precision, teamwork, and mission focus associated with aviation.
 
 <details>
-<summary><strong>🔎 A little more about how I build</strong> — click to expand</summary>
-<br/>
+<summary><strong>OPEN BRIEFING / How I build</strong></summary>
 
 I like projects that combine logic with a usable interface: tools that solve a real problem, explain their output, and feel good to use. I prefer learning by building, testing edge cases, and iterating on feedback.
 
 </details>
 
-## <a id="toolkit"></a>🛠️ Toolkit
+---
+
+## 🧰 02 / TECHNICAL LOADOUT
 
 <div align="center">
 
@@ -58,47 +56,37 @@ I like projects that combine logic with a usable interface: tools that solve a r
 
 </div>
 
-<details>
-<summary><strong>🧰 Technologies and areas I'm exploring</strong></summary>
-<br/>
+| SYSTEM AREA | CURRENT FOCUS |
+|:--|:--|
+| **Web systems** | Responsive interfaces, browser applications |
+| **Programming** | Python, JavaScript |
+| **Data & backend** | Firebase, browser storage, APIs |
+| **Computer science** | Problem solving, mathematics, algorithms |
+| **Exploration** | AI/ML and practical applications |
 
-| Area | Focus |
-|---|---|
-| Web development | Responsive interfaces, browser applications |
-| Programming | Python, JavaScript |
-| Data & backend | Firebase, browser storage, APIs |
-| Computer science | Problem solving, mathematics, algorithms |
-| Exploring | AI/ML and practical applications |
+<details>
+<summary><strong>VIEW TECHNICAL NOTES</strong></summary>
+
+- **Frontend:** HTML, CSS, JavaScript, Canvas.
+- **Programming & computation:** Python, SymPy, Pyodide.
+- **Backend & sync:** Firebase and browser storage.
+- **Workflow:** Git, GitHub, Linux.
 
 </details>
 
-## <a id="hub"></a>🌌 Step inside my project universe
+---
+
+## 🛫 03 / MISSION PROJECTS
 
 <div align="center">
 
-<a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#cosmic-snap-lab">
-  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/cosmic-hub-card.svg" width="100%" alt="Enter The Hub of Webs — projects, live previews and Cosmic Snap Lab"/>
+<a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#featured">
+  <img src="https://img.shields.io/badge/OPEN%20THE%20HUB-Launch%20Project%20Hangar-0B2945?style=for-the-badge&logo=github&logoColor=white&labelColor=061426" alt="Open The Hub of Webs"/>
 </a>
 
-**Not just a portfolio — an interactive launchpad.**
-
-Explore my projects, open live previews, inspect experiments, and discover the **Cosmic Snap Lab**.
-
-<a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#cosmic-snap-lab"><img src="https://img.shields.io/badge/🚀%20ENTER%20THE%20HUB-Open%20interactive%20project%20universe-00D5F2?style=for-the-badge&labelColor=111B39" alt="Enter The Hub of Webs"/></a>
-
-<details>
-<summary><strong>✨ What can I explore inside?</strong> — click to reveal</summary>
-
-- 🎮 Interactive projects and browser experiments.
-- 🧮 Mathematics and productivity tools.
-- 🟣 Cosmic Snap Lab — six stones, multiple modes and snap effects.
-- 🔍 Project source, previews and build experiments.
-
-</details>
+<sub>PROJECT HANGAR • LIVE PREVIEWS • SOURCE CODE • EXPERIMENTS</sub>
 
 </div>
-
-## <a id="projects"></a>🚀 Featured projects
 
 <table>
 <tr>
@@ -110,7 +98,7 @@ A browser-based mathematics workbench for symbolic algebra, calculus, matrices, 
 
 **Built with:** HTML · CSS · JavaScript · Pyodide · SymPy
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="OmniMath source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="OmniMath source"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -121,7 +109,7 @@ A mobile-friendly retro arcade with Snake, Mine-Tac-Toe, and classic Tic-Tac-Toe
 
 **Built with:** HTML5 Canvas · CSS · JavaScript
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Arcade source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="Arcade source"/></a>
 
 </td>
 </tr>
@@ -134,7 +122,7 @@ A synthwave-style 3D perspective arcade game with procedural audio, ghost racing
 
 **Built with:** HTML Canvas · CSS · JavaScript · Web Audio API
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/neon_run"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Neon Drift source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/neon_run"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="Neon Drift source"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -145,7 +133,7 @@ A marks, SGPA, and CGPA calculator with target simulation, PDF parsing, and opti
 
 **Built with:** HTML · CSS · JavaScript · Firebase
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="CGPA source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="CGPA source"/></a>
 
 </td>
 </tr>
@@ -158,7 +146,7 @@ A personal project hub for organizing and launching web projects, with code view
 
 **Built with:** HTML · CSS · JavaScript
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Hub source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="Hub source"/></a>
 
 </td>
 <td width="50%" valign="top">
@@ -169,62 +157,61 @@ A calendar-based expense tracker with daily limits, category logging, and local 
 
 **Built with:** HTML · CSS · JavaScript
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY/expenses"><img src="https://img.shields.io/badge/Source%20Code-View-00D4FF?style=flat-square&logo=github" alt="Expense tracker source"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY/expenses"><img src="https://img.shields.io/badge/OPEN%20SOURCE-0B2945?style=flat-square&logo=github" alt="Expense tracker source"/></a>
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>🗂️ More repositories and experiments</strong> — open to explore</summary>
-<br/>
+<summary><strong>ADDITIONAL FLIGHT LOG / More repositories</strong></summary>
 
 - [snake-server](https://github.com/AIRFORCE-SUBH-PANDEY/snake-server) — multiplayer Snake server experiment.
 - [taskflow.py](https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py) — task and priority organizer.
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/See%20every%20repository-Explore-7C3AED?style=for-the-badge&logo=github" alt="All repositories"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-OPEN%20HANGAR-163D5A?style=for-the-badge&logo=github" alt="All repositories"/></a>
 
 </details>
 
-## <a id="activity"></a>📈 GitHub activity
+---
+
+## 📡 04 / ACTIVITY LOG
 
 <div align="center">
 
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
-  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/stats.svg" alt="GitHub statistics" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY&show_icons=true&hide_border=true&bg_color=07182B&title_color=9DD9F2&text_color=DCE8F0&icon_color=78C7E8&ring_color=78C7E8" alt="GitHub statistics" width="48%"/>
 </a>
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories">
-  <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/profile/top-langs.svg" alt="Most used languages" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AIRFORCE-SUBH-PANDEY&layout=compact&hide_border=true&bg_color=07182B&title_color=9DD9F2&text_color=DCE8F0&langs_count=8" alt="Most used languages" width="48%"/>
 </a>
 
-<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&theme=dark&hide_border=true&background=050816&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&currStreakNum=E6EDF3&sideLabels=E6EDF3&sideNums=E6EDF3&dates=9CA3AF" alt="GitHub contribution streak" width="100%"/>
-
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/Want%20to%20see%20what%20I'm%20building%3F-View%20repositories-00D4FF?style=for-the-badge&logo=github&logoColor=111827" alt="Browse repositories"/></a>
+<img src="https://streak-stats.demolab.com?user=AIRFORCE-SUBH-PANDEY&hide_border=true&background=07182B&ring=78C7E8&fire=9DD9F2&currStreakLabel=9DD9F2&currStreakNum=F1F7FC&sideLabels=DCE8F0&sideNums=F1F7FC&dates=91A9BA" alt="GitHub contribution streak" width="100%"/>
 
 </div>
 
 <details>
-<summary><strong>📌 What these panels show</strong></summary>
-<br/>
+<summary><strong>READ THE INSTRUMENT PANEL</strong></summary>
 
 - **GitHub stats:** public repository and contribution summary.
 - **Top languages:** language distribution detected across public repositories; this is not a measure of skill.
 - **Contribution streak:** consecutive days with qualifying GitHub contributions.
 
-The first two cards are generated and stored in this repository by GitHub Actions.
-
 </details>
 
-## <a id="connect"></a>🤝 Connect
+---
+
+## 📬 05 / ESTABLISH CONTACT
 
 <div align="center">
 
-<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/GitHub-AIRFORCE--SUBH--PANDEY-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><img src="https://img.shields.io/badge/GITHUB-AIRFORCE--SUBH--PANDEY-0B2945?style=for-the-badge&logo=github&logoColor=white&labelColor=061426" alt="GitHub profile"/></a>
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-163D5A?style=for-the-badge&logo=github&logoColor=white&labelColor=061426" alt="Explore repositories"/></a>
 
-<br/><br/>
+<br/>
 
-<sub>Thanks for stopping by. Have a great day! ✨</sub>
+<sub>END OF BRIEFING • THANKS FOR VISITING</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:00D4FF,35:18264B,70:30204D,100:070B18" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:527A91,35:174766,70:0B2945,100:061426&height=125&section=footer" width="100%" alt="Navy and steel-blue aviation-inspired footer"/>
 
 </div>
