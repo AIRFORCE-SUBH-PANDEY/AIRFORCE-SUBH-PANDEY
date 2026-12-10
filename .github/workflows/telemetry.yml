@@ -27,7 +27,7 @@ jobs:
           python-version: "3.12"
       - name: Regenerate SVG cards and telemetry JSON
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_telemetry.py
       - name: Commit only generated changes
         run: |
