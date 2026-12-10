@@ -17,7 +17,7 @@
   <a href="#contact"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-contact.svg" width="72" alt="Contact" /></a>
 </p>
 <p align="center">
-  <a href="https://airforce-subh-pandey.github.io/"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/launch-cockpit.svg" width="190" alt="Launch cockpit" /></a>
+  <a href="https://airforce-subh-pandey.github.io/thehubofwebs/thewebofgits.html#featured"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/launch-cockpit.svg" width="190" alt="Launch cockpit" /></a>
 </p>
 
 </div>
