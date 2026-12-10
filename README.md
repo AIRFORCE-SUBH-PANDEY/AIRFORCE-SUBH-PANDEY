@@ -1,4 +1,11 @@
 <a id="top"></a>
+<div align="right">
+<a href="https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1965432&lang=2&reg=48">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/IAF_Crest.svg" width="112" alt="Indian Air Force crest — official 2023 design"/>
+</a>
+<br/>
+<sub>IAF crest · source: Indian Air Force / Wikimedia Commons · <a href="https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1965432&lang=2&reg=48">official crest description</a></sub>
+</div>
 <div align="center">
 
 <a href="#hangar"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg"><img src="./assets/hero.svg" width="100%" alt="Personal flight dossier with original jet artwork"/></picture></a>
