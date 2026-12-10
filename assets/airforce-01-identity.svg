@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="660" viewBox="0 0 1200 660" role="img"><title>Subh Pandey — Air Force-inspired profile section</title><defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#06101b"/><stop offset=".55" stop-color="#142832"/><stop offset="1" stop-color="#050b12"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#1b3440"/><stop offset="1" stop-color="#09151e"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#8d7041"/><stop offset=".5" stop-color="#f0d99e"/><stop offset="1" stop-color="#8d7041"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bc8ba" stroke-opacity=".12"/></pattern>
+<g id="crown" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"><path d="M-72 8L-58-25-28-5 0-47 28-5 58-25 72 8 60 34H-60Z"/><path d="M-60 18H60M-48 34H48"/><circle cx="-58" cy="-25" r="4" fill="#e8d39b"/><circle cx="0" cy="-47" r="4" fill="#e8d39b"/><circle cx="58" cy="-25" r="4" fill="#e8d39b"/></g>
+<g id="wings" fill="#a8c8bf" opacity=".75"><path d="M0 0C-55-36-120-44-185-28-122-12-75 2-22 14H0Z"/><path d="M0 0C55-36 120-44 185-28 122-12 75 2 22 14H0Z"/></g>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
+</style></defs><rect width="1200" height="660" fill="url(#bg)"/><rect width="1200" height="660" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
+<g transform="translate(1010 145)"><use xlink:href="#wings"/><use xlink:href="#crown"/></g>
+<text x="64" y="76" class="eyebrow mono">PERSONAL FLIGHT DECK / INDIA / ENGINEERING</text>
+<text x="64" y="230" font-size="88" font-weight="800" letter-spacing="3">SUBH PANDEY</text>
+<text x="70" y="292" font-size="29" class="teal mono">COMPUTER SCIENCE · AI &amp; MACHINE LEARNING</text>
+<text x="70" y="355" class="body">THINK LIKE AN ENGINEER. BUILD WITH PRECISION. AIM HIGH.</text>
+<text x="70" y="420" class="small mono">INDEPENDENT STUDENT BUILDER · AVIATION-INSPIRED PROFILE</text>
+<rect x="64" y="470" width="1072" height="118" rx="14" class="card"/>
+<text x="94" y="515" class="eyebrow mono">PERSONAL AVIATION CREST</text><text x="94" y="552" class="small">A custom crown-and-wings motif — decorative artwork, not an official IAF insignia.</text>
+<text x="64" y="630" class="small">NOT AN OFFICIAL INDIAN AIR FORCE ACCOUNT</text></svg>
