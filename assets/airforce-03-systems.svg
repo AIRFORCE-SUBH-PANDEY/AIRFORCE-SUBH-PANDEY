@@ -8,6 +8,15 @@
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
 </style></defs><rect width="1200" height="820" fill="url(#bg)"/><rect width="1200" height="820" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
+<!-- airforce-live-atmosphere-v1 -->
+<g fill="none">
+<path d="M0 260H190V220H350V290H520 M1200 330H1040V270H900V350H760" stroke="#31a8ff" stroke-width="3" stroke-opacity=".32"/>
+<path d="M0 700H210V650H370V720H520 M1200 590H1020V640H870V570H720" stroke="#4ed7e7" stroke-width="3" stroke-opacity=".28"/>
+<g stroke="#56c9ff" stroke-width="2" fill="#56c9ff" fill-opacity=".12"><circle cx="190" cy="220" r="8"/><circle cx="350" cy="290" r="8"/><circle cx="1040" cy="270" r="8"/><circle cx="210" cy="650" r="8"/><circle cx="870" cy="570" r="8"/></g>
+<path d="M0 0V820" stroke="#30a9ff" stroke-width="3" opacity=".25"><animate attributeName="opacity" values=".05;.55;.05" dur="5s" repeatCount="indefinite"/></path>
+<path d="M0 0H1200" stroke="#3fc8ff" stroke-width="2" opacity=".35"><animate attributeName="d" values="M0 180H1200;M0 650H1200;M0 180H1200" dur="12s" repeatCount="indefinite"/></path>
+<g fill="#76e4ff"><circle cx="350" cy="290" r="5"><animate attributeName="r" values="3;10;3" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="870" cy="570" r="5"><animate attributeName="r" values="3;10;3" dur="3.6s" repeatCount="indefinite"/></circle></g>
+</g>
 <text x="64" y="70" class="eyebrow mono">02 / FLIGHT SYSTEMS</text><text x="64" y="132" class="title">TECHNICAL LOADOUT</text><path d="M64 158H1136" stroke="url(#gold)" stroke-width="2"/>
 <rect x="64" y="205" width="520" height="210" rx="16" class="card"/><rect x="616" y="205" width="520" height="210" rx="16" class="card"/>
 <text x="96" y="260" class="eyebrow mono">01 / PROGRAMMING &amp; INTERFACES</text><text x="96" y="325" class="body">Python · JavaScript</text><text x="96" y="365" class="body">HTML · CSS</text><text x="96" y="400" class="small">Responsive interfaces · Browser applications</text>
