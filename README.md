@@ -1,4 +1,4 @@
-<!-- Asset validation refresh -->
+<!-- Asset validation refresh: generated SVGs -->
 <a id="top"></a>
 
 <div align="center">
