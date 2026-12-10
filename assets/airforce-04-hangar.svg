@@ -8,6 +8,16 @@
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#edf1ec}.mono{font-family:'Courier New',monospace;letter-spacing:2px}.gold{fill:#e8ce91}.teal{fill:#a5cfc0}.muted{fill:#a9bbb8}.eyebrow{font-size:16px;letter-spacing:4px;fill:#d7bd7f}.title{font-size:42px;font-weight:800;letter-spacing:1px}.body{font-size:22px;fill:#d9e3de}.small{font-size:16px;fill:#a9bbb8}.card{fill:url(#panel);stroke:#91b3a6;stroke-opacity:.42;stroke-width:1.5}.link{fill:#f0d69a;text-decoration:underline}
 </style></defs><rect width="1200" height="1600" fill="url(#bg)"/><rect width="1200" height="1600" fill="url(#grid)"/><path d="M0 0H1200V180Q800 100 500 210T0 180Z" fill="#1b4a5b" opacity=".18"/>
+<!-- airforce-live-atmosphere-v1 -->
+<g>
+<path d="M0 1450 L360 1160 H840 L1200 1450" fill="none" stroke="#6da4c5" stroke-opacity=".18" stroke-width="4"/>
+<path d="M0 1510 L420 1160 M1200 1510 L780 1160" fill="none" stroke="#6da4c5" stroke-opacity=".13" stroke-width="3"/>
+<path d="M600 1160V1600" stroke="#e6c77b" stroke-opacity=".2" stroke-width="3" stroke-dasharray="20 24"><animate attributeName="stroke-dashoffset" from="0" to="-176" dur="6s" repeatCount="indefinite"/></path>
+<g fill="#edc875"><circle cx="160" cy="1470" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="300" cy="1370" r="5"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="900" cy="1370" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="1040" cy="1470" r="5"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle></g>
+<path d="M70 180H1130" stroke="#54a8d5" stroke-opacity=".28" stroke-width="3"/>
+<path d="M900 115 Q950 100 1010 115" stroke="#8dc9e8" stroke-width="2" stroke-dasharray="5 10" fill="none"><animate attributeName="stroke-dashoffset" from="0" to="-60" dur="4s" repeatCount="indefinite"/></path>
+<g transform="translate(980 105)" fill="#a8d5eb" opacity=".48"><path d="M0 0L48 -7 24 0 48 7Z"><animateTransform attributeName="transform" type="translate" values="0 0;-190 18;0 0" dur="20s" repeatCount="indefinite"/></path></g>
+</g>
 <text x="64" y="70" class="eyebrow mono">03 / ENGINEERING HANGAR</text><text x="64" y="132" class="title">EVERY BUILD IS A SORTIE</text><path d="M64 158H1136" stroke="url(#gold)" stroke-width="2"/>
 <text x="64" y="190" class="small">SELECT A PROJECT TITLE TO OPEN ITS REPOSITORY</text>
 <g>
