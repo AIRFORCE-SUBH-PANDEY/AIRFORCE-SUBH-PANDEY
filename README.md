@@ -9,7 +9,7 @@
 <a href="#flight-log"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-flightlog.svg"><img src="./assets/nav-flightlog.svg" alt="Flight log"/></picture></a>
 <a href="#contact"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-contact.svg"><img src="./assets/nav-contact.svg" alt="Contact"/></picture></a>
 
-<a href="https://airforce-subh-pandey.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/launch-cockpit.svg"><img src="./assets/launch-cockpit.svg" width="320" alt="Launch cockpit"/></picture></a>
+<a href="https://airforce-subh-pandey.github.io/AIRFORCE-SUBH-PANDEY/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/launch-cockpit.svg"><img src="./assets/launch-cockpit.svg" width="320" alt="Launch cockpit"/></picture></a>
 
 </div>
 
