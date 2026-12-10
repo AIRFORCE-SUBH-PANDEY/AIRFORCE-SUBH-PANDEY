@@ -123,14 +123,38 @@ def telemetry_svg(light=False):
   x=64+i*180;w=140*item["bytes"]/max([z["bytes"] for z in top] or [1]);s+=t(x,716,item["name"],13,"ink",700)+f'<rect x="{x}" y="725" width="140" height="7" rx="3" fill="#153B61" opacity=".6"/><rect x="{x}" y="725" width="{w:.1f}" height="7" rx="3" fill="#E8C872"><animate attributeName="width" from="0" to="{w:.1f}" dur="1.2s" fill="freeze"/></rect>'
  return s+"</svg>"
 def contact_card(title,url,light=False):
- p=colors(light);s=start(520,138,title,light)+b(4,4,512,130)+f'<circle cx="66" cy="69" r="22" fill="none" stroke="{p[6]}" stroke-width="3" class="pulse"/><circle cx="66" cy="69" r="36" fill="none" stroke="{p[6]}" stroke-opacity=".55"><animate attributeName="r" values="27;44;27" dur="3s" repeatCount="indefinite"/></circle>'+t(120,80,title,27,"ink",800,'letter-spacing="4"')+'</svg>'
- return s
+ p=colors(light);ink=p[4];gold=p[6];line=p[7]
+ s=start(760,164,title+" contact card",light)
+ s+=f'<rect x="5" y="5" width="750" height="154" rx="27" fill="#06152D" fill-opacity=".94" stroke="{line}" stroke-width="2"/>'
+ s+=f'<path d="M28 26H732" stroke="{line}" stroke-opacity=".22"/><path d="M28 138H732" stroke="{line}" stroke-opacity=".18"/>'
+ s+=f'<circle cx="100" cy="82" r="52" fill="none" stroke="{gold}" stroke-width="2" stroke-opacity=".75"/><circle cx="100" cy="82" r="39" fill="{line}" fill-opacity=".12" stroke="{line}" stroke-opacity=".55"/>'
+ if title=="GITHUB":
+  s+=f'<g transform="translate(100 82)" fill="{ink}"><circle r="25"/><path d="M-19 -14L-24 -29L-8 -23L8 -23L24 -29L19 -14" fill="{ink}"/><path d="M-12 18Q-20 25 -16 34Q-6 37 -5 26L-5 18M12 18Q20 25 16 34Q6 37 5 26L5 18" fill="{ink}"/><path d="M-11 -3Q-11 -14 0 -14Q11 -14 11 -3V10Q11 17 0 17Q-11 17 -11 10Z" fill="#06152D"/><circle cx="-5" cy="-4" r="2.3" fill="{ink}"/><circle cx="5" cy="-4" r="2.3" fill="{ink}"/></g>'
+  sub="SOURCE CODE  /  PROJECTS  /  OPEN BUILDS"
+ else:
+  s+=f'<rect x="70" y="52" width="60" height="60" rx="9" fill="{line}"/><text x="100" y="99" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800" fill="#06152D">in</text>'
+  sub="PROFESSIONAL NETWORK  /  CONNECT &amp; COLLABORATE"
+ s+=t(190,78,title,30,"ink",800,'letter-spacing="5"')
+ s+=f'<text x="192" y="111" fill="{p[5]}" font-family="monospace" font-size="12" letter-spacing="2">{sub}</text>'
+ s+=f'<circle cx="690" cy="82" r="25" fill="{gold}" fill-opacity=".14" stroke="{gold}" stroke-opacity=".7"/><path d="M678 82H700M691 73L700 82L691 91" fill="none" stroke="{gold}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+ return s+"</svg>"
+def contact_footer(light=False):
+ p=colors(light)
+ s=start(1200,116,"Air Force inspired closing motto and profile disclaimer",light)
+ s+=f'<rect x="4" y="4" width="1192" height="108" rx="22" fill="#06152D" fill-opacity=".94" stroke="{p[7]}" stroke-width="2"/>'
+ s+=f'<path d="M34 28H1166" stroke="{p[7]}" stroke-opacity=".4"/>'
+ s+=t(52,67,"NABHAH SPRISHAM DEEPTAM",18,"gold",700,'letter-spacing="4"')
+ s+=t(52,91,"AVIATION INSPIRED  /  NOT AN OFFICIAL INDIAN AIR FORCE ACCOUNT",11,"muted",600,'letter-spacing="1.5"')
+ s+=f'<path d="M1105 56L1135 56M1124 45L1135 56L1124 67" fill="none" stroke="{p[6]}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+ return s+"</svg>"
+
 for light,folder in [(False,A),(True,L)]:
  for name,fn in [("hero",hero),("briefing",briefing),("arsenal",arsenal),("flightlog",flightlog),("telemetry",telemetry_svg)]:
   put(folder/(name+".svg"),fn(light))
  put(folder/"hangar.svg",start(1200,220,"03 The hangar",light)+l(64,65,"03 / ENGINEERING HANGAR")+t(64,135,"THE HANGAR",48,"ink",800)+t(66,178,"NUMBERED BUILDS / README SUMMARIES / SELECTED PUBLIC WORK",14,"mono muted")+"</svg>")
  put(folder/"contact-github.svg",contact_card("GITHUB","https://github.com/"+U,light))
  put(folder/"contact-linkedin.svg",contact_card("LINKEDIN","https://www.linkedin.com/in/sai-hiren-075669451",light))
+ put(folder/"contact-footer.svg",contact_footer(light))
  for i,pr in enumerate(projects,1):
   slug=re.sub("[^a-z0-9]+","-",pr["name"].lower()).strip("-")
   put(folder/f"project-{slug}.svg",project_svg(pr,i,light));pr["asset"]=f"project-{slug}.svg"
