@@ -1,11 +1,9 @@
 <!-- Asset validation refresh: final SVG build -->
 <a id="top"></a>
 
-<div align="center">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/IAF_Crest.svg" width="112" alt="Indian Air Force crest"/>
-
-</div>
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/IAF_Crest.svg" width="160" alt="Indian Air Force crest"/>
+</p>
 
 ![Personal flight dossier with mission statements and original jet artwork](https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/hero.svg)
 
