@@ -1,17 +1,71 @@
+<a id="top"></a>
 <div align="center">
 
-<img src="./assets/airforce-01-identity.svg" width="100%" alt="Personal flight dossier — aviation-inspired engineering profile"/>
+<a href="#hangar"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/hero.svg"><img src="./assets/hero.svg" width="100%" alt="Personal flight dossier with original jet artwork"/></picture></a>
 
-<img src="./assets/airforce-02-mission.svg" width="100%" alt="01 Mission briefing — discipline, precision and purpose"/>
+<a href="#briefing"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-briefing.svg"><img src="./assets/nav-briefing.svg" alt="Briefing"/></picture></a>
+<a href="#arsenal"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-arsenal.svg"><img src="./assets/nav-arsenal.svg" alt="Arsenal"/></picture></a>
+<a href="#hangar"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-hangar.svg"><img src="./assets/nav-hangar.svg" alt="Hangar"/></picture></a>
+<a href="#flight-log"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-flightlog.svg"><img src="./assets/nav-flightlog.svg" alt="Flight log"/></picture></a>
+<a href="#contact"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/nav-contact.svg"><img src="./assets/nav-contact.svg" alt="Contact"/></picture></a>
 
-<img src="./assets/airforce-03-systems.svg" width="100%" alt="02 Technical arsenal — languages and tools detected from public repositories"/>
+<a href="./docs/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/launch-cockpit.svg"><img src="./assets/launch-cockpit.svg" width="320" alt="Launch cockpit"/></picture></a>
 
-<img src="./assets/airforce-04-hangar.svg" width="100%" alt="03 The hangar — pinned and public software projects"/>
+</div>
 
-<img src="./assets/airforce-05-flightlog.svg" width="100%" alt="04 GitHub flight log — animated radar and repository links"/>
+<a id="briefing"></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/briefing.svg"><img src="./assets/briefing.svg" width="100%" alt="01 Mission briefing"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
 
-<img src="./assets/airforce-06-telemetry.svg" width="100%" alt="Live flight telemetry — contributions, streaks, commits, pull requests, followers and top languages"/>
+<a id="arsenal"></a>
+<details open>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/arsenal.svg"><img src="./assets/arsenal.svg" width="100%" alt="02 Technical arsenal"/></picture></summary>
+</details>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
 
-<img src="./assets/airforce-07-contact.svg" width="100%" alt="Radio transmission — GitHub and LinkedIn contact links"/>
+<a id="hangar"></a>
+<details open>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/hangar.svg"><img src="./assets/hangar.svg" width="100%" alt="03 The hangar"/></picture></summary>
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-omnimathsolver.svg"><img src="./assets/project-omnimathsolver.svg" width="100%" alt="OmniMath Solver project"/></picture></a></td>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-thehubofwebs.svg"><img src="./assets/project-thehubofwebs.svg" width="100%" alt="The Hub of Webs project"/></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-ultimate-game-arcade.svg"><img src="./assets/project-ultimate-game-arcade.svg" width="100%" alt="Ultimate Game Arcade project"/></picture></a></td>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/neon_run"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-neon-run.svg"><img src="./assets/project-neon-run.svg" width="100%" alt="Neon Run project"/></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/expenses"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-expenses.svg"><img src="./assets/project-expenses.svg" width="100%" alt="Expense tracker project"/></picture></a></td>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/project-cgpacalculator.svg"><img src="./assets/project-cgpacalculator.svg" width="100%" alt="CGPA marks studio project"/></picture></a></td>
+</tr>
+</table>
+<details>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/additional-records.svg"><img src="./assets/additional-records.svg" width="100%" alt="Additional hangar records"/></picture></summary>
+- [Taskflow](https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py) — a Python task and priority organizer.
+</details>
+</details>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
 
+<a id="flight-log"></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/flightlog.svg"><img src="./assets/flightlog.svg" width="100%" alt="04 GitHub flight log"/></picture>
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/AIRFORCE-SUBH-PANDEY?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/flight-code.svg"><img src="./assets/flight-code.svg" width="100%" alt="Code and repositories"/></picture></a></td>
+<td width="50%"><a href="#telemetry"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/flight-contributions.svg"><img src="./assets/flight-contributions.svg" width="100%" alt="Contribution record"/></picture></a></td>
+</tr>
+</table>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
+
+<a id="telemetry"></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg"><img src="./assets/telemetry.svg" width="100%" alt="Live flight telemetry"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/runway.svg"><img src="./assets/runway.svg" width="100%" alt="Runway divider"/></picture>
+
+<a id="contact"></a>
+<div align="center">
+<a href="https://github.com/AIRFORCE-SUBH-PANDEY"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/contact-github.svg"><img src="./assets/contact-github.svg" width="48%" alt="GITHUB"/></picture></a>
+<a href="https://www.linkedin.com/in/sai-hiren-075669451"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/contact-linkedin.svg"><img src="./assets/contact-linkedin.svg" width="48%" alt="LINKEDIN"/></picture></a>
+<p><strong>NABHAH SPRISHAM DEEPTAM</strong></p>
+<p><sub>Aviation inspired. Not an official Indian Air Force account.</sub></p>
+<p><a href="#top">↑ BACK TO TOP</a></p>
 </div>
