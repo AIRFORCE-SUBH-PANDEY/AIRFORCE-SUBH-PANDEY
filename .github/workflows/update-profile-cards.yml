@@ -1,10 +1,11 @@
-name: Update profile statistics cards
+name: Refresh aviation profile telemetry
 
 on:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/update-profile-cards.yml"
-      - "README.md"
+      - "scripts/update_telemetry.py"
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
@@ -12,33 +13,27 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: true
+
 jobs:
-  generate:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
-
-      - name: Generate GitHub statistics card
-        uses: stats-organization/github-readme-stats-action@v2
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit generated cards
+          python-version: "3.12"
+      - name: Generate SVG panels from GitHub API
+        env:
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_telemetry.py
+      - name: Commit refreshed SVG panels
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update profile statistics cards" || exit 0
-          git push
+          git add assets/airforce-*.svg
+          git diff --cached --quiet || (git commit -m "Refresh aviation profile telemetry" && git push)
