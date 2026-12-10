@@ -136,3 +136,5 @@ divider=start(1200,92,"Runway divider")+'<path d="M20 46H1180" stroke="#D5EDFF" 
 put(A/"runway.svg",divider);put(L/"runway.svg",divider.replace("#00308F","#EAF4FF"))
 tele["projects"]=projects;put(D/"telemetry.json",json.dumps(tele,indent=2))
 print(f"Generated {len(repos)} non-empty repositories, {len(projects)} project cards, telemetry.")
+
+# Refresh profile visuals and cockpit telemetry on this workflow dispatch.
