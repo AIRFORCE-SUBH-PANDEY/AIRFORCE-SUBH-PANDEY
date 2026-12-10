@@ -9,9 +9,16 @@
 
 <div align="center">
 
-[BRIEFING](#briefing) · [ARSENAL](#arsenal) · [HANGAR](#hangar) · [FLIGHT LOG](#flight-log) · [CONTACT](#contact)
-
-[✈ LAUNCH COCKPIT](https://airforce-subh-pandey.github.io/AIRFORCE-SUBH-PANDEY/)
+<p align="center">
+  <a href="#briefing"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-briefing.svg" width="72" alt="Briefing" /></a>
+  <a href="#arsenal"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-arsenal.svg" width="72" alt="Arsenal" /></a>
+  <a href="#hangar"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-hangar.svg" width="72" alt="Hangar" /></a>
+  <a href="#flight-log"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-flightlog.svg" width="72" alt="Flight log" /></a>
+  <a href="#contact"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/nav-contact.svg" width="72" alt="Contact" /></a>
+</p>
+<p align="center">
+  <a href="https://airforce-subh-pandey.github.io/AIRFORCE-SUBH-PANDEY/"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/launch-cockpit.svg" width="190" alt="Launch cockpit" /></a>
+</p>
 
 </div>
 
