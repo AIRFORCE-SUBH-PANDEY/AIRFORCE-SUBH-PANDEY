@@ -30,13 +30,18 @@ def colors(light):
  return ("#EAF4FF","#B5D9F5","#D8EBFA","#F7FBFF","#102B4A","#315B7B","#9A6B0A","#3678A8") if light else ("#00308F","#287DB8","#06152D","#061B35","#F5FAFF","#C8E7FA","#E8C872","#A8E5FF")
 def start(w,h,title,light=False):
  a,b,c,d,ink,muted,gold,line=colors(light)
- return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{e(title)}"><title>{e(title)}</title><defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="{a}"/><stop offset=".55" stop-color="{b}"/><stop offset="1" stop-color="{c}"/></linearGradient><linearGradient id="panel"><stop stop-color="{d}"/><stop offset="1" stop-color="{c}"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="{line}" stroke-opacity=".18"/></pattern><style>
+ return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{e(title)}"><title>{e(title)}</title><defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="{a}"/><stop offset=".55" stop-color="{b}"/><stop offset="1" stop-color="{c}"/></linearGradient><linearGradient id="panel"><stop stop-color="{d}"/><stop offset="1" stop-color="{c}"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="{line}" stroke-opacity=".18"/></pattern><style>
 text{{font-family:Arial,Helvetica,sans-serif}}.mono{{font-family:monospace;letter-spacing:3px}}.ink{{fill:{ink}}}.muted{{fill:{muted}}}.gold{{fill:{gold}}}.panel{{fill:url(#panel);stroke:{line};stroke-opacity:.8}}
 @keyframes rise{{from{{opacity:0;transform:translateY(15px)}}to{{opacity:1;transform:translateY(0)}}}}@keyframes spin{{to{{transform:rotate(360deg)}}}}@keyframes pulse{{50%{{opacity:.3;transform:scale(1.15)}}}}@keyframes drift{{50%{{transform:translateX(20px)}}}}@keyframes twinkle{{50%{{opacity:.18}}}}@keyframes scan{{to{{transform:translateY(150px);opacity:0}}}}@keyframes type{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0)}}}}
 .enter{{animation:rise .7s both}}.sweep{{transform-origin:center;animation:spin 8s linear infinite}}.pulse{{transform-origin:center;animation:pulse 3s ease-in-out infinite}}.drift{{animation:drift 12s ease-in-out infinite}}.twinkle{{animation:twinkle 2.4s ease-in-out infinite}}.scan{{animation:scan 4s linear infinite}}.type{{animation:type 3.2s steps(36,end) .3s both}}
 @media(prefers-reduced-motion:reduce){{*,*::before,*::after{{animation:none!important;transition:none!important}}}}
 </style></defs><rect width="{w}" height="{h}" fill="url(#sky)"/><rect width="{w}" height="{h}" fill="url(#grid)"/>'''
-def t(x,y,s,size=18,cl="ink",weight=400,extra=""):return f'<text x="{x}" y="{y}" class="{cl}" font-size="{size}" font-weight="{weight}" {extra}>{e(s)}</text>'
+def t(x,y,s,size=18,cl="ink",weight=400,extra=""):
+ m=re.search(r'\bclass="([^"]*)"',extra)
+ if m:
+  cl=" ".join(dict.fromkeys((cl+" "+m.group(1)).split()))
+  extra=extra[:m.start()]+extra[m.end():]
+ return f'<text x="{x}" y="{y}" class="{cl}" font-size="{size}" font-weight="{weight}" {extra}>{e(s)}</text>'
 def l(x,y,s):return t(x,y,s,13,"mono gold")
 def b(x,y,w,h):return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="20" class="panel"/>'
 def radar(x,y,r=100):return f'<g transform="translate({x} {y})" fill="none" stroke="#9ADFFF"><circle r="{r}"/><circle r="{r*.68}"/><circle r="{r*.35}"/><path d="M-{r+8} 0H{r+8}M0 -{r+8}V{r+8}"/><path d="M0 0L{r*.9} -{r*.4}A{r} {r} 0 0 1 {r*.9} {r*.4}Z" fill="#83DFFF" fill-opacity=".3" stroke="none" class="sweep"/><circle cx="35" cy="-26" r="4" fill="#E8C872" class="pulse"/></g>'
@@ -117,7 +122,7 @@ def telemetry_svg(light=False):
   x=64+i*180;w=140*item["bytes"]/max([z["bytes"] for z in top] or [1]);s+=t(x,716,item["name"],13,"ink",700)+f'<rect x="{x}" y="725" width="140" height="7" rx="3" fill="#153B61" opacity=".6"/><rect x="{x}" y="725" width="{w:.1f}" height="7" rx="3" fill="#E8C872"><animate attributeName="width" from="0" to="{w:.1f}" dur="1.2s" fill="freeze"/></rect>'
  return s+"</svg>"
 def contact_card(title,url,light=False):
- p=colors(light);s=start(520,138,title,light)+b(4,4,512,130)+f'<circle cx="66" cy="69" r="22" fill="none" stroke="{p[6]}" stroke-width="3" class="pulse"/><circle cx="66" cy="69" r="36" fill="none" stroke="{p[6]}" stroke-opacity=".55"><animate attributeName="r" values="27;44;27" dur="3s" repeatCount="indefinite"/></circle>'+t(120,80,title,27,"ink",800,'letter-spacing="4"')+f'<a xlink:href="{url}"><rect x="4" y="4" width="512" height="130" fill="transparent"/></a></svg>'
+ p=colors(light);s=start(520,138,title,light)+b(4,4,512,130)+f'<circle cx="66" cy="69" r="22" fill="none" stroke="{p[6]}" stroke-width="3" class="pulse"/><circle cx="66" cy="69" r="36" fill="none" stroke="{p[6]}" stroke-opacity=".55"><animate attributeName="r" values="27;44;27" dur="3s" repeatCount="indefinite"/></circle>'+t(120,80,title,27,"ink",800,'letter-spacing="4"')+'</svg>'
  return s
 for light,folder in [(False,A),(True,L)]:
  for name,fn in [("hero",hero),("briefing",briefing),("arsenal",arsenal),("flightlog",flightlog),("telemetry",telemetry_svg)]:
