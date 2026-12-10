@@ -6,9 +6,9 @@ Only this README.md is modified.
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sukhoi_Su_30_MKI.jpg/1280px-Sukhoi_Su_30_MKI.jpg" width="100%" alt="Indian Air Force Su-30MKI taking off at Aero India 2025"/>
+<img src="./assets/airforce-hero-background.svg" width="100%" alt="Custom Indian Air Force-inspired hero background with fighter silhouette, radar rings and tricolour accent"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05090D,15:101B1D,50:182C2B,100:263C36&height=210&section=header&text=THE%20INDIAN%20AIR%20POWER%20SPIRIT&fontSize=30&fontColor=F0EBDD&fontAlignY=38&desc=DISCIPLINE%20%E2%80%A2%20PRECISION%20%E2%80%A2%20ENGINEERING%20%E2%80%A2%20INNOVATION&descSize=12&descAlignY=62" width="100%" alt="Dark air-power title panel"/>
+<img src="./assets/airforce-hero-background.svg" width="100%" alt="Air-power cinematic background artwork"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2600&pause=900&color=B9D7C9&center=true&vCenter=true&width=760&lines=SUBH+PANDEY+%2F+CSE+%26+AI%2FML;THINK+LIKE+AN+ENGINEER.;BUILD+WITH+PRECISION.;AIM+HIGH.+STAY+GROUNDED." alt="Animated aviation-inspired identity"/>
 
@@ -20,9 +20,9 @@ Only this README.md is modified.
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Indian_Air_Force_Rafale_fighter.jpg/1280px-Indian_Air_Force_Rafale_fighter.jpg" width="100%" alt="Indian Air Force Rafale fighter aircraft"/>
+<img src="./assets/airforce-mission-background.svg" width="100%" alt="Custom mission briefing SVG background with fighter silhouette and radar display"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D0D,50:14211D,100:080D0D&height=72&section=header&text=01%20%2F%20THE%20PILOT&fontSize=25&fontColor=C5D9CB&fontAlignY=55" width="100%" alt="The pilot section title"/>
+<img src="./assets/airforce-mission-background.svg" width="100%" alt="Mission briefing background"/>
 
 </div>
 
@@ -69,8 +69,8 @@ Plan with clarity. Execute with precision. Learn from every sortie.
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sukhoi_Su_30_MKI.jpg/1280px-Sukhoi_Su_30_MKI.jpg" width="100%" alt="Su-30MKI of the Indian Air Force performing a takeoff"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D0D,50:17231F,100:080D0D&height=72&section=header&text=02%20%2F%20THE%20AIRFRAME&fontSize=25&fontColor=C5D9CB&fontAlignY=55" width="100%" alt="The airframe section title"/>
+<img src="./assets/airforce-mission-background.svg" width="100%" alt="Airframe section radar and aircraft background"/>
+<img src="./assets/airforce-mission-background.svg" width="100%" alt="Airframe section visual background"/>
 
 </div>
 
@@ -109,8 +109,8 @@ Plan with clarity. Execute with precision. Learn from every sortie.
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Indian_Air_Force_Rafale_fighter.jpg/1280px-Indian_Air_Force_Rafale_fighter.jpg" width="100%" alt="Indian Air Force Rafale combat aircraft"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D0D,50:241D12,100:080D0D&height=72&section=header&text=03%20%2F%20THE%20HANGAR&fontSize=25&fontColor=D8C08A&fontAlignY=55" width="100%" alt="The hangar section title"/>
+<img src="./assets/airforce-hangar-background.svg" width="100%" alt="Custom hangar SVG background with aircraft silhouette and engineering grid"/>
+<img src="./assets/airforce-hangar-background.svg" width="100%" alt="Hangar section artwork"/>
 
 <sub>ENGINEERING PROJECTS / EACH BUILD IS A SORTIE</sub>
 
@@ -214,8 +214,8 @@ HTML · CSS · JavaScript
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sukhoi_Su_30_MKI.jpg/1280px-Sukhoi_Su_30_MKI.jpg" width="100%" alt="Indian Air Force Su-30MKI in flight"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D0D,50:14211D,100:080D0D&height=72&section=header&text=04%20%2F%20THE%20FLIGHT%20RECORD&fontSize=23&fontColor=C5D9CB&fontAlignY=55" width="100%" alt="Flight record section title"/>
+<img src="./assets/airforce-flightlog-background.svg" width="100%" alt="Custom flight log SVG background with radar rings and flight path graph"/>
+<img src="./assets/airforce-flightlog-background.svg" width="100%" alt="Flight record section background"/>
 
 <a href="https://github.com/AIRFORCE-SUBH-PANDEY">
 <img src="https://github-readme-stats.vercel.app/api?username=AIRFORCE-SUBH-PANDEY&show_icons=true&hide_border=true&bg_color=080D0D&title_color=C5A66A&text_color=E4E2D7&icon_color=8EB7A5" alt="GitHub statistics" width="48%"/>
@@ -234,7 +234,7 @@ HTML · CSS · JavaScript
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05090D,50:182C2B,100:263C36&height=90&section=header&text=05%20%2F%20THE%20NEXUS%20EVENT&fontSize=25&fontColor=D8C08A&fontAlignY=55" width="100%" alt="The nexus event closing title"/>
+<img src="./assets/airforce-footer-background.svg" width="100%" alt="Custom Air Force-inspired closing SVG background with fighter silhouette and tricolour strip"/>
 
 <sub>CLOSING TRANSMISSION / THANKS FOR TAKING A LOOK</sub>
 
@@ -249,13 +249,6 @@ HTML · CSS · JavaScript
 
 <sub>AVIATION-INSPIRED • STUDENT BUILDER • ENGINEERING IN PROGRESS</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263C36,45:182C2B,75:101B1D,100:05090D&height=150&section=footer" width="100%" alt="Dark aviation footer"/>
+<img src="./assets/airforce-footer-background.svg" width="100%" alt="Air-power inspired footer background"/>
 
 </div>
-
----
-
-### IMAGE CREDITS
-- Su-30MKI at Aero India 2025: [Sanil Nath / Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Sukhoi_Su_30_MKI.jpg).
-- Indian Air Force Rafale: [Indian Air Force / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indian_Air_Force_Rafale_fighter.jpg).
-
