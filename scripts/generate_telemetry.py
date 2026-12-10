@@ -1,3 +1,4 @@
+# Aircraft silhouette refinement: clear formation jets and runway flypasts.
 import os,json,urllib.request,datetime,html,pathlib,re,collections
 U="AIRFORCE-SUBH-PANDEY";T=os.environ["GITHUB_TOKEN"];API="https://api.github.com";H={"Authorization":f"Bearer {T}","Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}
 A=pathlib.Path("assets");L=A/"light";D=pathlib.Path("docs")
