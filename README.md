@@ -66,4 +66,4 @@
   <a href="https://www.linkedin.com/in/subh-p-32b796368/"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/contact-linkedin.svg" width="100%" alt="LinkedIn" /></a>
 </p>
 <img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/contact-footer.svg" width="100%" alt="Aviation inspired closing panel" />
-<p align="center"><a href="#top"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/back-to-top.svg" width="100%" alt="Back to top" /></a></p>
+<p align="center"><a href="#top"><img src="https://raw.githubusercontent.com/AIRFORCE-SUBH-PANDEY/AIRFORCE-SUBH-PANDEY/main/assets/back-to-top.svg" width="120" height="65" alt="Back to top" /></a></p>
