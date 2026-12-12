@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T06:37:32.508769+00:00",
-  "total_contributions": 614,
-  "commits": 604,
+  "updated_at": "2026-12-12T00:31:57.151781+00:00",
+  "total_contributions": 670,
+  "commits": 660,
   "pull_requests": 0,
   "followers": 1,
   "current_streak": 3,
@@ -9,11 +9,11 @@
   "top_languages": [
     {
       "name": "HTML",
-      "bytes": 562198
+      "bytes": 628660
     },
     {
       "name": "JavaScript",
-      "bytes": 36065
+      "bytes": 43263
     },
     {
       "name": "Python",
@@ -22,10 +22,6 @@
   ],
   "contribution_weeks": [
     [
-      {
-        "date": "2025-12-11",
-        "count": 0
-      },
       {
         "date": "2025-12-12",
         "count": 0
@@ -1588,7 +1584,11 @@
       },
       {
         "date": "2026-12-11",
-        "count": 1
+        "count": 57
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0
       }
     ]
   ],
@@ -1606,18 +1606,6 @@
       "asset": "project-thehubofwebs.svg"
     },
     {
-      "name": "omnimathsolver",
-      "title": "Omnimathsolver",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver",
-      "description": "OmniMath Solver is a browser-based mathematics workbench for scientific calculations, symbolic algebra and calculus. Open [index.html](./index.html) in a modern browser, or enable ",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-omnimathsolver.svg"
-    },
-    {
       "name": "ultimate-game-arcade",
       "title": "Ultimate Game Arcade",
       "url": "https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade",
@@ -1628,6 +1616,30 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-ultimate-game-arcade.svg"
+    },
+    {
+      "name": "snake-server",
+      "title": "Snake Server",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/snake-server",
+      "description": "Authoritative two-player competitive Snake WebSocket backend for [Ultimate Game Arcade](https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade). 1. Open https://render.com/ a",
+      "language": "JavaScript",
+      "tech": [
+        "JavaScript"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-snake-server.svg"
+    },
+    {
+      "name": "omnimathsolver",
+      "title": "Omnimathsolver",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver",
+      "description": "OmniMath Solver is a browser-based mathematics workbench for scientific calculations, symbolic algebra and calculus. Open [index.html](./index.html) in a modern browser, or enable ",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-omnimathsolver.svg"
     },
     {
       "name": "neon_run",
@@ -1678,6 +1690,6 @@
       "asset": "project-taskflow-py.svg"
     }
   ],
-  "repositories_count": 7,
+  "repositories_count": 8,
   "additional_repositories": []
 }
