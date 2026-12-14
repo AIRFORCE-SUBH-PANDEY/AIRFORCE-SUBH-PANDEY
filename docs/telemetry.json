@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-13T22:52:47.630337+00:00",
-  "total_contributions": 688,
-  "commits": 677,
+  "updated_at": "2026-12-14T10:46:31.045656+00:00",
+  "total_contributions": 712,
+  "commits": 701,
   "pull_requests": 0,
-  "followers": 4,
-  "current_streak": 4,
+  "followers": 5,
+  "current_streak": 1,
   "longest_streak": 11,
   "top_languages": [
     {
       "name": "HTML",
-      "bytes": 632373
+      "bytes": 705807
     },
     {
       "name": "JavaScript",
-      "bytes": 43263
+      "bytes": 48195
     },
     {
       "name": "Python",
@@ -1585,33 +1585,25 @@
       {
         "date": "2026-12-13",
         "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 24
       }
     ]
   ],
   "projects": [
     {
-      "name": "thehubofwebs",
-      "title": "Thehubofwebs",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs",
-      "description": "A personal code vault and project launcher built as a single-file HTML web application (`index.html`) with a frosted-glass, pastel violet-and-mint UI[cite: 2]. It organizes your re",
+      "name": "neon_run",
+      "title": "Neon Run",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/neon_run",
+      "description": "A fast-paced, single-file 3D perspective arcade game built with vanilla HTML5 Canvas, CSS, and the Web Audio API. Dodge rhythm-synced barriers, collect energy orbs, race your perso",
       "language": "HTML",
       "tech": [
         "HTML"
       ],
       "role": "APPLICATION / SOFTWARE",
-      "asset": "project-thehubofwebs.svg"
-    },
-    {
-      "name": "ultimate-game-arcade",
-      "title": "Ultimate Game Arcade",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade",
-      "description": "A mobile-friendly retro arcade in a single HTML file. Three games, no installs, no dependencies. <!-- Add a screenshot: put it in an assets/ folder and uncomment the next line --> ",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-ultimate-game-arcade.svg"
+      "asset": "project-neon-run.svg"
     },
     {
       "name": "snake-server",
@@ -1626,6 +1618,30 @@
       "asset": "project-snake-server.svg"
     },
     {
+      "name": "ultimate-game-arcade",
+      "title": "Ultimate Game Arcade",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade",
+      "description": "A mobile-friendly retro arcade in a single HTML file. Three games, no installs, no dependencies. <!-- Add a screenshot: put it in an assets/ folder and uncomment the next line --> ",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-ultimate-game-arcade.svg"
+    },
+    {
+      "name": "thehubofwebs",
+      "title": "Thehubofwebs",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs",
+      "description": "A personal code vault and project launcher built as a single-file HTML web application (`index.html`) with a frosted-glass, pastel violet-and-mint UI[cite: 2]. It organizes your re",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-thehubofwebs.svg"
+    },
+    {
       "name": "omnimathsolver",
       "title": "Omnimathsolver",
       "url": "https://github.com/AIRFORCE-SUBH-PANDEY/omnimathsolver",
@@ -1636,18 +1652,6 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-omnimathsolver.svg"
-    },
-    {
-      "name": "neon_run",
-      "title": "Neon Run",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/neon_run",
-      "description": "A fast-paced, single-file 3D perspective arcade game built with vanilla HTML5 Canvas, CSS, and the Web Audio API. Dodge rhythm-synced barriers, collect energy orbs, race your perso",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-neon-run.svg"
     },
     {
       "name": "expenses",
