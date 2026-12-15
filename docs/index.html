@@ -15,8 +15,6 @@ button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #fff
 .section{margin:28px 0;padding:26px;position:relative}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.project,.metric,.stacktile{background:rgba(3,19,39,.78);border:1px solid var(--line);border-radius:18px;padding:18px}.project{text-decoration:none;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-5px);border-color:var(--gold)}.project h3{margin:8px 0}.project p{font-size:.94rem}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.filters button{background:#0a3158;color:var(--white);border-color:var(--line);font-size:.75rem}.filters button[aria-pressed=true]{background:var(--gold);color:#08264a}.stacktile{animation:rise .4s both}.stacktile[hidden]{display:none}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .radarshell{height:300px;position:relative}.radarshell canvas{width:100%;height:100%;display:block;cursor:crosshair}.hint{font-size:.82rem;color:var(--muted)}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}.langbar{background:rgba(3,19,39,.78);border:1px solid var(--line);border-radius:14px;padding:12px}.langbar i{display:block;height:7px;border-radius:9px;background:linear-gradient(90deg,var(--gold),var(--sky));margin-top:9px;width:0;animation:grow 1.1s forwards}@keyframes grow{to{width:var(--w)}}.contrib{display:grid;grid-template-columns:repeat(26,minmax(4px,1fr));gap:3px}.contrib i{height:9px;border-radius:2px;background:#17395c}.contrib i[data-v="1"]{background:#397a9d}.contrib i[data-v="2"]{background:#56a8c9}.contrib i[data-v="3"]{background:#8dd8ed}.metric strong{display:block;font-size:2rem;color:var(--gold);margin-top:9px}
 footer{padding:40px 0;color:var(--gold);font:.75rem ui-monospace,monospace;letter-spacing:.14em}
-.visitor-monitor{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(3,19,39,.78);display:flex;justify-content:center;align-items:center;gap:clamp(20px,5vw,56px);flex-wrap:wrap;text-align:center;letter-spacing:.08em}
-.visitor-stat{min-width:125px}.visitor-stat strong{display:block;color:var(--gold);font:800 clamp(1.35rem,4vw,2rem) ui-monospace,SFMono-Regular,Consolas,monospace;margin-top:5px}.visitor-stat span{font: .68rem ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted)}.visitor-live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#69e6a6;box-shadow:0 0 12px #69e6a6;margin-right:7px}
 
 @media(max-width:760px){.hero{grid-template-columns:1fr}.scene{height:220px;grid-row:1}.jet{width:180px}.hero-copy{grid-row:2}.section{padding:18px}.moon{width:62px;height:62px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
@@ -31,32 +29,7 @@ footer{padding:40px 0;color:var(--gold);font:.75rem ui-monospace,monospace;lette
 <section class="section panel" id="hangar"><div class="eyebrow">03 / ENGINEERING HANGAR</div><h2>PROJECT RADAR</h2><p class="hint">Select a radar blip or project card to open its source repository.</p><div class="radarshell"><canvas id="radar" aria-label="Interactive project radar. Click a blip to open its repository." tabindex="0"></canvas></div><div class="grid" id="projects"></div></section>
 <section class="section panel" id="telemetry"><div class="eyebrow">LIVE FLIGHT TELEMETRY</div><h2>GITHUB SIGNAL</h2><div class="metrics" id="metrics"><div class="metric">LOADING TELEMETRY…</div></div><h3 class="eyebrow">TOP LANGUAGES</h3><div id="language-bars" class="grid"></div><h3 class="eyebrow">CONTRIBUTION GRID</h3><div id="contribution-grid" class="grid" aria-label="Contribution history"></div><p class="hint" id="updated"></p></section>
 <section class="section panel" id="contact"><div class="eyebrow">04 / RADIO TRANSMISSION</div><h2>OPEN CHANNEL</h2><a class="goldbtn" href="https://github.com/AIRFORCE-SUBH-PANDEY">GITHUB</a> <a class="goldbtn" href="https://www.linkedin.com/in/subh-p-32b796368/">LINKEDIN</a></section>
-</main><footer>NABHAH SPRISHAM DEEPTAM · AVIATION INSPIRED. NOT AN OFFICIAL INDIAN AIR FORCE ACCOUNT.
-<div class="visitor-monitor" aria-label="Live website visitor statistics">
- <div class="visitor-stat"><span>TOTAL VISITORS</span><strong id="visitor-total">—</strong></div>
- <div class="visitor-stat"><span><i class="visitor-live" aria-hidden="true"></i>ONLINE NOW</span><strong id="visitor-online">—</strong></div>
-</div></footer>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
-<script>
-(function(){
-  const firebaseConfig={apiKey:"AIzaSyA5K_PZhf3vQ2j8xySisvqqWeipKmb5p14",authDomain:"websitecounter.firebaseapp.com",databaseURL:"https://websitecounter-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"websitecounter",storageBucket:"websitecounter.firebasestorage.app",messagingSenderId:"1007582324308",appId:"1:1007582324308:web:3cc17033c88d90692a2fc1",measurementId:"G-0MXJSS9BFF"};
-  const totalEl=document.getElementById("visitor-total"),onlineEl=document.getElementById("visitor-online");
-  if(!totalEl||!onlineEl||!window.firebase)return;
-  try{
-    if(!firebase.apps.length)firebase.initializeApp(firebaseConfig);
-    const auth=firebase.auth(),db=firebase.database();
-    auth.signInAnonymously().then(()=>{
-      const uid=auth.currentUser.uid,visits=db.ref("visits"),presence=db.ref("presence/"+uid);
-      visits.child(uid).transaction(current=>current===null?true:undefined);
-      visits.on("value",snap=>{totalEl.textContent=Object.keys(snap.val()||{}).length.toLocaleString();},()=>{totalEl.textContent="—";});
-      db.ref("presence").on("value",snap=>{onlineEl.textContent=Object.keys(snap.val()||{}).length.toLocaleString();},()=>{onlineEl.textContent="—";});
-      db.ref(".info/connected").on("value",snap=>{if(snap.val()===true){presence.onDisconnect().remove().then(()=>presence.set({connectedAt:firebase.database.ServerValue.TIMESTAMP}));}});
-    }).catch(()=>{totalEl.textContent="—";onlineEl.textContent="—";});
-  }catch(e){totalEl.textContent="—";onlineEl.textContent="—";}
-})();
-</script>
+</main><footer>NABHAH SPRISHAM DEEPTAM · AVIATION INSPIRED. NOT AN OFFICIAL INDIAN AIR FORCE ACCOUNT.</footer>
 <script>
 (function(){
 "use strict";
