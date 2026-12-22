@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T08:56:04.663407+00:00",
-  "total_contributions": 786,
-  "commits": 775,
+  "updated_at": "2026-12-22T16:48:09.905152+00:00",
+  "total_contributions": 814,
+  "commits": 803,
   "pull_requests": 0,
   "followers": 5,
   "current_streak": 2,
@@ -9,7 +9,7 @@
   "top_languages": [
     {
       "name": "HTML",
-      "bytes": 827317
+      "bytes": 865174
     },
     {
       "name": "JavaScript",
@@ -1588,7 +1588,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 30
+        "count": 58
       }
     ]
   ],
@@ -1616,6 +1616,18 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-thehubofwebs.svg"
+    },
+    {
+      "name": "taskflow.py",
+      "title": "Taskflow",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py",
+      "description": "git commit -m \"Add taskflow CLI script\" git remote add origin https://github.com/your-username/your-repo-name.git",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-taskflow-py.svg"
     },
     {
       "name": "snake-server",
@@ -1676,26 +1688,14 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-expenses.svg"
-    },
-    {
-      "name": "cgpacalculator",
-      "title": "Cgpacalculator",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator",
-      "description": "A single-file web application for calculating SGPA and CGPA, breaking down PESU-style assessment components (ISA 1, ISA 2, Assignment, ESA, and Lab), importing marks from PDFs or a",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-cgpacalculator.svg"
     }
   ],
   "repositories_count": 9,
   "additional_repositories": [
     {
-      "name": "taskflow.py",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py",
-      "description": "git commit -m \"Add taskflow CLI script\" git remote add origin https://github.com/your-username/your-repo-name.git"
+      "name": "cgpacalculator",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/cgpacalculator",
+      "description": "A single-file web application for calculating SGPA and CGPA, breaking down PESU-style assessment components (ISA 1, ISA 2, Assignment, ESA, and Lab), importing marks from PDFs or a"
     }
   ]
 }
