@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T01:27:11.392399+00:00",
-  "total_contributions": 756,
-  "commits": 745,
+  "updated_at": "2026-12-22T08:56:04.663407+00:00",
+  "total_contributions": 786,
+  "commits": 775,
   "pull_requests": 0,
   "followers": 5,
-  "current_streak": 1,
+  "current_streak": 2,
   "longest_streak": 11,
   "top_languages": [
     {
       "name": "HTML",
-      "bytes": 744887
+      "bytes": 827317
     },
     {
       "name": "JavaScript",
-      "bytes": 54671
+      "bytes": 60371
     },
     {
       "name": "Python",
@@ -1588,11 +1588,23 @@
       },
       {
         "date": "2026-12-22",
-        "count": 0
+        "count": 30
       }
     ]
   ],
   "projects": [
+    {
+      "name": "OverClocked.exe",
+      "title": "Overclocked.Exe",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/OverClocked.exe",
+      "description": "A software build; explore its source and documentation.",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-overclocked-exe.svg"
+    },
     {
       "name": "thehubofwebs",
       "title": "Thehubofwebs",
@@ -1606,18 +1618,6 @@
       "asset": "project-thehubofwebs.svg"
     },
     {
-      "name": "ultimate-game-arcade",
-      "title": "Ultimate Game Arcade",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade",
-      "description": "A mobile-friendly retro arcade in a single HTML file. Three games, no installs, no dependencies. <!-- Add a screenshot: put it in an assets/ folder and uncomment the next line --> ",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-ultimate-game-arcade.svg"
-    },
-    {
       "name": "snake-server",
       "title": "Snake Server",
       "url": "https://github.com/AIRFORCE-SUBH-PANDEY/snake-server",
@@ -1628,6 +1628,18 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-snake-server.svg"
+    },
+    {
+      "name": "ultimate-game-arcade",
+      "title": "Ultimate Game Arcade",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/ultimate-game-arcade",
+      "description": "A mobile-friendly retro arcade in a single HTML file. Three games, no installs, no dependencies. <!-- Add a screenshot: put it in an assets/ folder and uncomment the next line --> ",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-ultimate-game-arcade.svg"
     },
     {
       "name": "neon_run",
@@ -1676,20 +1688,14 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-cgpacalculator.svg"
-    },
-    {
-      "name": "taskflow.py",
-      "title": "Taskflow",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py",
-      "description": "git commit -m \"Add taskflow CLI script\" git remote add origin https://github.com/your-username/your-repo-name.git",
-      "language": "Python",
-      "tech": [
-        "Python"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-taskflow-py.svg"
     }
   ],
-  "repositories_count": 8,
-  "additional_repositories": []
+  "repositories_count": 9,
+  "additional_repositories": [
+    {
+      "name": "taskflow.py",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/taskflow.py",
+      "description": "git commit -m \"Add taskflow CLI script\" git remote add origin https://github.com/your-username/your-repo-name.git"
+    }
+  ]
 }
