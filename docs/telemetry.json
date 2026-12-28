@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:56:14.765235+00:00",
+  "updated_at": "2026-12-28T06:38:00.926472+00:00",
   "total_contributions": 0,
   "commits": 0,
   "pull_requests": 0,
@@ -1585,22 +1585,14 @@
       {
         "date": "2026-12-27",
         "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
       }
     ]
   ],
   "projects": [
-    {
-      "name": "thehubofwebs",
-      "title": "Thehubofwebs",
-      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs",
-      "description": "A personal code vault and project launcher built as a single-file HTML web application (`index.html`) with a frosted-glass, pastel violet-and-mint UI[cite: 2]. It organizes your re",
-      "language": "HTML",
-      "tech": [
-        "HTML"
-      ],
-      "role": "APPLICATION / SOFTWARE",
-      "asset": "project-thehubofwebs.svg"
-    },
     {
       "name": "OverClocked.exe",
       "title": "Overclocked.Exe",
@@ -1612,6 +1604,18 @@
       ],
       "role": "APPLICATION / SOFTWARE",
       "asset": "project-overclocked-exe.svg"
+    },
+    {
+      "name": "thehubofwebs",
+      "title": "Thehubofwebs",
+      "url": "https://github.com/AIRFORCE-SUBH-PANDEY/thehubofwebs",
+      "description": "A personal code vault and project launcher built as a single-file HTML web application (`index.html`) with a frosted-glass, pastel violet-and-mint UI[cite: 2]. It organizes your re",
+      "language": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "role": "APPLICATION / SOFTWARE",
+      "asset": "project-thehubofwebs.svg"
     },
     {
       "name": "SignalZero",
